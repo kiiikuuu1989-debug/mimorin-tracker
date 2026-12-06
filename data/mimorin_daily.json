@@ -1,1 +1,104 @@
-{} 
+{
+  "2026-12-05": {
+    "dow": "土",
+    "source": "確定",
+    "items": [
+      {
+        "rank": 1,
+        "sales": 695125,
+        "seats": 754356,
+        "shows": 3092,
+        "theaters": 249,
+        "wow": null,
+        "title": "VIVANT"
+      },
+      {
+        "rank": 2,
+        "sales": 39853,
+        "seats": 187280,
+        "shows": 1204,
+        "theaters": 229,
+        "wow": null,
+        "title": "ビリーと魔法のはじまり"
+      },
+      {
+        "rank": 3,
+        "sales": 32629,
+        "seats": 112784,
+        "shows": 818,
+        "theaters": 228,
+        "wow": null,
+        "title": "ゴジラ-0.0"
+      },
+      {
+        "rank": 4,
+        "sales": 31383,
+        "seats": 52139,
+        "shows": 388,
+        "theaters": 210,
+        "wow": null,
+        "title": "映画ちいかわ 人魚の島のひみつ"
+      },
+      {
+        "rank": 5,
+        "sales": 17613,
+        "seats": 91308,
+        "shows": 710,
+        "theaters": 199,
+        "wow": null,
+        "title": "お姉ちゃんの翠くん"
+      },
+      {
+        "rank": 6,
+        "sales": 13411,
+        "seats": 66551,
+        "shows": 565,
+        "theaters": 223,
+        "wow": null,
+        "title": "魔法使いの夜"
+      }
+    ]
+  },
+  "2026-12-04": {
+    "dow": "金",
+    "source": "確定",
+    "items": [
+      {
+        "rank": 1,
+        "sales": 656770,
+        "seats": 778604,
+        "shows": 3211,
+        "theaters": 250,
+        "wow": null,
+        "title": "VIVANT"
+      },
+      {
+        "rank": 2,
+        "sales": 15594,
+        "seats": 179671,
+        "shows": 1150,
+        "theaters": 229,
+        "wow": null,
+        "title": "ビリーと魔法のはじまり"
+      },
+      {
+        "rank": 3,
+        "sales": 13767,
+        "seats": 117708,
+        "shows": 841,
+        "theaters": 227,
+        "wow": null,
+        "title": "ゴジラ-0.0"
+      },
+      {
+        "rank": 4,
+        "sales": 12418,
+        "seats": 92210,
+        "shows": 731,
+        "theaters": 199,
+        "wow": null,
+        "title": "お姉ちゃんの翠くん"
+      }
+    ]
+  }
+}
