@@ -1,104 +1,120 @@
-{
-  "2026-12-05": {
-    "dow": "土",
-    "source": "確定",
-    "items": [
-      {
-        "rank": 1,
-        "sales": 695125,
-        "seats": 754356,
-        "shows": 3092,
-        "theaters": 249,
-        "wow": null,
-        "title": "VIVANT"
-      },
-      {
-        "rank": 2,
-        "sales": 39853,
-        "seats": 187280,
-        "shows": 1204,
-        "theaters": 229,
-        "wow": null,
-        "title": "ビリーと魔法のはじまり"
-      },
-      {
-        "rank": 3,
-        "sales": 32629,
-        "seats": 112784,
-        "shows": 818,
-        "theaters": 228,
-        "wow": null,
-        "title": "ゴジラ-0.0"
-      },
-      {
-        "rank": 4,
-        "sales": 31383,
-        "seats": 52139,
-        "shows": 388,
-        "theaters": 210,
-        "wow": null,
-        "title": "映画ちいかわ 人魚の島のひみつ"
-      },
-      {
-        "rank": 5,
-        "sales": 17613,
-        "seats": 91308,
-        "shows": 710,
-        "theaters": 199,
-        "wow": null,
-        "title": "お姉ちゃんの翠くん"
-      },
-      {
-        "rank": 6,
-        "sales": 13411,
-        "seats": 66551,
-        "shows": 565,
-        "theaters": 223,
-        "wow": null,
-        "title": "魔法使いの夜"
-      }
-    ]
-  },
-  "2026-12-04": {
-    "dow": "金",
-    "source": "確定",
-    "items": [
-      {
-        "rank": 1,
-        "sales": 656770,
-        "seats": 778604,
-        "shows": 3211,
-        "theaters": 250,
-        "wow": null,
-        "title": "VIVANT"
-      },
-      {
-        "rank": 2,
-        "sales": 15594,
-        "seats": 179671,
-        "shows": 1150,
-        "theaters": 229,
-        "wow": null,
-        "title": "ビリーと魔法のはじまり"
-      },
-      {
-        "rank": 3,
-        "sales": 13767,
-        "seats": 117708,
-        "shows": 841,
-        "theaters": 227,
-        "wow": null,
-        "title": "ゴジラ-0.0"
-      },
-      {
-        "rank": 4,
-        "sales": 12418,
-        "seats": 92210,
-        "shows": 731,
-        "theaters": 199,
-        "wow": null,
-        "title": "お姉ちゃんの翠くん"
-      }
-    ]
-  }
-}
+import json
+import os
+import re
+import unicodedata
+import urllib.request
+from bs4 import BeautifulSoup
+
+URL = "https://mimorin2014.com/?pc"
+DATA_FILE = "data/mimorin_daily.json"
+
+def normalize_title(title: str) -> str:
+    t = unicodedata.normalize("NFKC", title).strip()
+    t = re.sub(r"\s+", " ", t)
+    return t
+
+def clean_int(val: str) -> int:
+    digits = re.sub(r"[^\d]", "", val)
+    return int(digits) if digits else 0
+
+def fetch_and_parse():
+    req = urllib.request.Request(
+        URL,
+        headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}
+    )
+    with urllib.request.urlopen(req, timeout=25) as res:
+        html = res.read().decode("utf-8", errors="ignore")
+
+    soup = BeautifulSoup(html, "html.parser")
+
+    if os.path.exists(DATA_FILE):
+        with open(DATA_FILE, "r", encoding="utf-8") as f:
+            try:
+                db = json.load(f)
+            except json.JSONDecodeError:
+                db = {}
+    else:
+        db = {}
+
+    final_re = re.compile(r"（独立系を含む）デイリー合算ランキング：(\d{8})\(([日月火水木金土])\)")
+    mid_re = re.compile(r"（独立系を含む）デイリー合算ランキング（(\d+時中間集計)）：(\d{8})\(([日月火水木金土])\)")
+    updated_dates = []
+
+    for table in soup.find_all("table"):
+        prev_texts = []
+        curr = table
+        for _ in range(15):
+            curr = curr.find_previous()
+            if not curr:
+                break
+            txt = curr.get_text(" ", strip=True)
+            if txt:
+                prev_texts.append(txt)
+            if len(prev_texts) >= 6:
+                break
+        context_str = " ".join(prev_texts)
+
+        if "デイリー上映25分前販売数合計ランキング" not in context_str or "週間" in context_str:
+            continue
+
+        m_final = final_re.search(context_str)
+        m_mid = mid_re.search(context_str)
+
+        if m_final:
+            ymd, dow = m_final.group(1), m_final.group(2)
+            source_label = "確定"
+        elif m_mid:
+            ymd, dow = m_mid.group(2), m_mid.group(3)
+            source_label = m_mid.group(1)
+        else:
+            continue
+
+        date_key = f"{ymd[:4]}-{ymd[4:6]}-{ymd[6:8]}"
+
+        # すでに「確定」がある日は中間集計で上書きしない
+        if date_key in db and db[date_key].get("source") == "確定" and source_label != "確定":
+            continue
+
+        items = []
+        for tr in table.find_all("tr"):
+            cells = [td.get_text(strip=True) for td in tr.find_all(["td", "th"])]
+            if len(cells) < 7:
+                continue
+            rank_str = cells[0].replace("*", "").strip()
+            if not rank_str.isdigit():
+                continue
+            rank = int(rank_str)
+            if rank < 1 or rank > 25:
+                continue
+
+            wow_raw = cells[5].replace("*", "").replace("%", "").strip()
+            wow_val = float(wow_raw) if re.match(r"^\d+(\.\d+)?$", wow_raw) else None
+
+            items.append({
+                "rank": rank,
+                "sales": clean_int(cells[1]),
+                "seats": clean_int(cells[2]),
+                "shows": clean_int(cells[3]),
+                "theaters": clean_int(cells[4]),
+                "wow": wow_val,
+                "title": normalize_title(cells[6]),
+            })
+
+        if items:
+            items.sort(key=lambda x: x["rank"])
+            db[date_key] = {
+                "dow": dow,
+                "source": source_label,
+                "items": items[:25]
+            }
+            if date_key not in updated_dates:
+                updated_dates.append(f"{date_key}({source_label})")
+
+    os.makedirs(os.path.dirname(DATA_FILE), exist_ok=True)
+    with open(DATA_FILE, "w", encoding="utf-8") as f:
+        json.dump(db, f, ensure_ascii=False, indent=2)
+
+    print(f"Updated dates: {updated_dates}")
+
+if __name__ == "__main__":
+    fetch_and_parse()
