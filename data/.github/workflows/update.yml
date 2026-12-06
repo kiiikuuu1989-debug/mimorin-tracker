@@ -1,0 +1,37 @@
+name: Daily Mimorin BoxOffice Update
+
+on:
+  schedule:
+    # UTC 16:05 = 日本時間 01:05（確定ランキング投稿直後）
+    - cron: '5 16 * * *'
+    # UTC 22:05 = 日本時間 07:05（取得漏れ防止のリトライ）
+    - cron: '5 22 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install beautifulsoup4
+
+      - name: Fetch latest daily ranking
+        run: python fetch_mimorin.py
+
+      - name: Commit and push updated JSON
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/mimorin_daily.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update daily box office data" && git push)
