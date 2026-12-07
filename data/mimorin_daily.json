@@ -27,7 +27,7 @@
         "seats": 112784,
         "shows": 818,
         "theaters": 228,
-        "wow": null,
+        "wow": 48.6,
         "title": "ゴジラ-0.0"
       },
       {
@@ -36,7 +36,7 @@
         "seats": 52139,
         "shows": 388,
         "theaters": 210,
-        "wow": null,
+        "wow": 78.4,
         "title": "映画ちいかわ 人魚の島のひみつ"
       },
       {
@@ -54,8 +54,179 @@
         "seats": 66551,
         "shows": 565,
         "theaters": 223,
-        "wow": null,
+        "wow": 52.8,
         "title": "魔法使いの夜"
+      },
+      {
+        "rank": 7,
+        "sales": 6320,
+        "seats": 22913,
+        "shows": 198,
+        "theaters": 201,
+        "wow": 43.3,
+        "title": "ママがもうこの世界にいなくても 私の命の日記"
+      },
+      {
+        "rank": 8,
+        "sales": 5407,
+        "seats": 35398,
+        "shows": 316,
+        "theaters": 208,
+        "wow": 29.6,
+        "title": "君の話"
+      },
+      {
+        "rank": 9,
+        "sales": 3841,
+        "seats": 16689,
+        "shows": 130,
+        "theaters": 151,
+        "wow": 28.6,
+        "title": "装甲騎兵ボトムズ 灰色の魔女(ヘクセ) 第1作"
+      },
+      {
+        "rank": 10,
+        "sales": 3565,
+        "seats": 18076,
+        "shows": 160,
+        "theaters": 198,
+        "wow": 45.5,
+        "title": "汝、星のごとく"
+      },
+      {
+        "rank": 11,
+        "sales": 3011,
+        "seats": 19546,
+        "shows": 166,
+        "theaters": 182,
+        "wow": 23.6,
+        "title": "ワンダンス"
+      },
+      {
+        "rank": 12,
+        "sales": 2755,
+        "seats": 28489,
+        "shows": 188,
+        "theaters": 104,
+        "wow": 39.1,
+        "title": "ラブル&クルー IN シアター"
+      },
+      {
+        "rank": 13,
+        "sales": 2260,
+        "seats": 15233,
+        "shows": 135,
+        "theaters": 55,
+        "wow": null,
+        "title": "バイオレント・ナイト2"
+      },
+      {
+        "rank": 14,
+        "sales": 2126,
+        "seats": 16905,
+        "shows": 140,
+        "theaters": 166,
+        "wow": 36.3,
+        "title": "クリスマス・キャロル/3人のゴーストたち"
+      },
+      {
+        "rank": 15,
+        "sales": 1528,
+        "seats": 10127,
+        "shows": 82,
+        "theaters": 100,
+        "wow": 37.7,
+        "title": "呪いのスマホ"
+      },
+      {
+        "rank": 16,
+        "sales": 1333,
+        "seats": 5107,
+        "shows": 43,
+        "theaters": 43,
+        "wow": 69.9,
+        "title": "我々は宇宙人"
+      },
+      {
+        "rank": 17,
+        "sales": 1221,
+        "seats": 9655,
+        "shows": 91,
+        "theaters": 100,
+        "wow": 27.7,
+        "title": "このごにおよんで愛など ゲストトーク付き上映会"
+      },
+      {
+        "rank": 18,
+        "sales": 1099,
+        "seats": 3837,
+        "shows": 35,
+        "theaters": 45,
+        "wow": null,
+        "title": "セブン"
+      },
+      {
+        "rank": 19,
+        "sales": 1076,
+        "seats": 2770,
+        "shows": 23,
+        "theaters": 21,
+        "wow": 17.4,
+        "title": "映画「タコピーの原罪 -ありがとう、また明日-」"
+      },
+      {
+        "rank": 20,
+        "sales": 656,
+        "seats": 4024,
+        "shows": 32,
+        "theaters": 38,
+        "wow": 41.2,
+        "title": "アザー・マミー"
+      },
+      {
+        "rank": 21,
+        "sales": 620,
+        "seats": 4318,
+        "shows": 31,
+        "theaters": 38,
+        "wow": 38.1,
+        "title": "SEVENTEEN WORLD TOUR ’NEW"
+      },
+      {
+        "rank": 22,
+        "sales": 595,
+        "seats": 3076,
+        "shows": 30,
+        "theaters": 54,
+        "wow": 24.1,
+        "title": "楽園追放 心のレゾナンス"
+      },
+      {
+        "rank": 23,
+        "sales": 582,
+        "seats": 1347,
+        "shows": 4,
+        "theaters": 6,
+        "wow": 10.0,
+        "title": "ザ・ファーザー・ミスアドベンチャー・オブ・クリフ・ブース"
+      },
+      {
+        "rank": 24,
+        "sales": 548,
+        "seats": 4274,
+        "shows": 41,
+        "theaters": 58,
+        "wow": 13.0,
+        "title": "ハウスメイド"
+      },
+      {
+        "rank": 25,
+        "sales": 543,
+        "seats": 5537,
+        "shows": 56,
+        "theaters": 73,
+        "wow": 28.2,
+        "title": "踊る大捜査線 N.E.W. メトロポリスを駆け抜けろ!"
       }
     ]
   },
