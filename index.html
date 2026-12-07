@@ -44,7 +44,7 @@
         <span class="text-slate-400">情報源：<a href="https://mimorin2014.com/?pc" target="_blank" rel="noopener noreferrer" class="underline hover:text-white">mimorin2014.com（独立系を含むデイリー合算ランキング）</a></span>
       </div>
       <div class="flex items-center gap-4 tabular-nums">
-        <span>収録期間：<strong id="recordedRangeLabel" class="text-white">2026/11/13(金) 〜 12/05(土)</strong></span>
+        <span>収録期間：<strong id="recordedRangeLabel" class="text-white">2026/11/13(金) 〜 12/06(日)</strong></span>
         <span>JSON同期状態：<strong id="jsonSyncTime" class="text-sky-300">確認中...</strong></span>
       </div>
     </div>
@@ -303,93 +303,122 @@
 
 <script>
 // ============================================================================
-// 1. 2026/11/13(金) 〜 2026/12/05(土) 全23日間 × TOP25 基準データベース
+// 1. 2026/11/13(金) 〜 2026/12/06(日) 全24日間 × TOP25 基準データベース
 // ============================================================================
-const STORAGE_KEY = 'mimorin_daily_top25_v7';
+const STORAGE_KEY = 'mimorin_daily_top25_v8';
 
-// 2026/12/05(土) 実測TOP25（mimorin2014.com/?pc 独立系を含むデイリー合算ランキング 19時集計）
+// 2026/12/06(日) 実測TOP25（mimorin2014.com/?pc 独立系を含むデイリー合算ランキング）
+const DEC06_CONFIRMED_TOP25 = [
+  { rank: 1, sales: 574024, seats: 617712, shows: 2540, theaters: 248, wow: null, title: "VIVANT" },
+  { rank: 2, sales: 54568, seats: 166439, shows: 1079, theaters: 229, wow: null, title: "ビリーと魔法のはじまり" },
+  { rank: 3, sales: 41423, seats: 98079, shows: 701, theaters: 228, wow: 62.8, title: "ゴジラ-0.0" },
+  { rank: 4, sales: 17306, seats: 49765, shows: 366, theaters: 209, wow: 90.0, title: "映画ちいかわ 人魚の島のひみつ" },
+  { rank: 5, sales: 11371, seats: 78582, shows: 639, theaters: 199, wow: null, title: "お姉ちゃんの翠くん" },
+  { rank: 6, sales: 9303, seats: 23219, shows: 197, theaters: 203, wow: 51.4, title: "ママがもうこの世界にいなくても 私の命の日記" },
+  { rank: 7, sales: 8695, seats: 52983, shows: 452, theaters: 223, wow: 49.0, title: "魔法使いの夜" },
+  { rank: 8, sales: 6032, seats: 31193, shows: 273, theaters: 207, wow: 33.1, title: "君の話" },
+  { rank: 9, sales: 5706, seats: 28900, shows: 189, theaters: 104, wow: 71.4, title: "ラブル&クルー IN シアター" },
+  { rank: 10, sales: 3739, seats: 14736, shows: 129, theaters: 198, wow: 48.3, title: "汝、星のごとく" },
+  { rank: 11, sales: 3345, seats: 17793, shows: 155, theaters: 182, wow: 34.6, title: "ワンダンス" },
+  { rank: 12, sales: 2380, seats: 14108, shows: 97, theaters: 151, wow: 26.2, title: "装甲騎兵ボトムズ 灰色の魔女(ヘクセ) 第1作" },
+  { rank: 13, sales: 2351, seats: 12337, shows: 102, theaters: 165, wow: 45.1, title: "クリスマス・キャロル/3人のゴーストたち" },
+  { rank: 14, sales: 2066, seats: 3436, shows: 31, theaters: 31, wow: null, title: "いれいす Summer Tour 2026 Irregular Vacation" },
+  { rank: 15, sales: 1989, seats: 7740, shows: 62, theaters: 99, wow: 44.0, title: "呪いのスマホ" },
+  { rank: 16, sales: 1658, seats: 11964, shows: 103, theaters: 55, wow: null, title: "バイオレント・ナイト2" },
+  { rank: 17, sales: 1452, seats: 4068, shows: 37, theaters: 43, wow: 73.0, title: "我々は宇宙人" },
+  { rank: 18, sales: 1142, seats: 2610, shows: 21, theaters: 22, wow: 26.6, title: "映画「タコピーの原罪 -ありがとう、また明日-」" },
+  { rank: 19, sales: 1095, seats: 8485, shows: 75, theaters: 102, wow: 28.6, title: "このごにおよんで愛など ゲストトーク付き上映会" },
+  { rank: 20, sales: 839, seats: 3813, shows: 34, theaters: 45, wow: null, title: "セブン" },
+  { rank: 21, sales: 604, seats: 1730, shows: 13, theaters: 21, wow: 29.5, title: "三代目 J SOUL BROTHERS 15TH ANNIVERSARY" },
+  { rank: 22, sales: 571, seats: 4562, shows: 44, theaters: 73, wow: 29.9, title: "踊る大捜査線 N.E.W. メトロポリスを駆け抜けろ!" },
+  { rank: 23, sales: 512, seats: 721, shows: 7, theaters: 7, wow: null, title: "アイアン・メイデン:バーニング・アンビション" },
+  { rank: 24, sales: 480, seats: 4033, shows: 37, theaters: 58, wow: 14.7, title: "ハウスメイド" },
+  { rank: 25, sales: 453, seats: 3188, shows: 30, theaters: 62, wow: 26.8, title: "楽園追放 心のレゾナンス" }
+];
+
+// 2026/12/05(土) 確定TOP25（mimorin2014.com/?pc 独立系を含むデイリー合算ランキング）
 const DEC05_CONFIRMED_TOP25 = [
-  { rank: 1, sales: 547807, seats: 597165, shows: 2445, theaters: 249, wow: null, title: "ＶＩＶＡＮＴ" },
-  { rank: 2, sales: 36670, seats: 152431, shows: 985, theaters: 229, wow: null, title: "ビリーと魔法のはじまり" },
-  { rank: 3, sales: 29877, seats: 49158, shows: 366, theaters: 210, wow: 78.9, title: "映画ちいかわ 人魚の島のひみつ" },
-  { rank: 4, sales: 28073, seats: 88259, shows: 638, theaters: 228, wow: 47.7, title: "ゴジラ－０．０" },
-  { rank: 5, sales: 16652, seats: 77610, shows: 603, theaters: 199, wow: null, title: "お姉ちゃんの翠くん" },
-  { rank: 6, sales: 10451, seats: 47581, shows: 406, theaters: 223, wow: 49.0, title: "魔法使いの夜" },
-  { rank: 7, sales: 5944, seats: 20468, shows: 178, theaters: 201, wow: 45.4, title: "ママがもうこの世界にいなくても 私の命の日記" },
-  { rank: 8, sales: 4544, seats: 27080, shows: 247, theaters: 208, wow: 28.8, title: "君の話" },
-  { rank: 9, sales: 3002, seats: 14035, shows: 125, theaters: 198, wow: 42.5, title: "汝、星のごとく" },
-  { rank: 10, sales: 2755, seats: 28489, shows: 188, theaters: 104, wow: 39.1, title: "ラブル＆クルー ＩＮ シアター" },
-  { rank: 11, sales: 2569, seats: 15360, shows: 131, theaters: 182, wow: 22.0, title: "ワンダンス" },
-  { rank: 12, sales: 2500, seats: 10614, shows: 82, theaters: 151, wow: 23.7, title: "装甲騎兵ボトムズ 灰色の魔女（ヘクセ） 第１作" },
-  { rank: 13, sales: 1784, seats: 10002, shows: 92, theaters: 55, wow: null, title: "バイオレント・ナイト２" },
-  { rank: 14, sales: 1511, seats: 11796, shows: 98, theaters: 166, wow: 32.4, title: "クリスマス・キャロル／３人のゴーストたち" },
-  { rank: 15, sales: 1229, seats: 4193, shows: 37, theaters: 43, wow: 78.5, title: "我々は宇宙人" },
-  { rank: 16, sales: 1146, seats: 7074, shows: 57, theaters: 100, wow: 32.1, title: "呪いのスマホ" },
-  { rank: 17, sales: 1083, seats: 7663, shows: 73, theaters: 100, wow: 29.8, title: "このごにおよんで愛など ゲストトーク付き上映会" },
-  { rank: 18, sales: 994, seats: 2248, shows: 19, theaters: 21, wow: 17.8, title: "映画「タコピーの原罪 －ありがとう、また明日－」" },
-  { rank: 19, sales: 923, seats: 3233, shows: 30, theaters: 45, wow: null, title: "セブン" },
-  { rank: 20, sales: 523, seats: 721, shows: 7, theaters: 7, wow: null, title: "アイアン・メイデン：バーニング・アンビション" },
+  { rank: 1, sales: 695125, seats: 754356, shows: 3092, theaters: 249, wow: null, title: "VIVANT" },
+  { rank: 2, sales: 39853, seats: 187280, shows: 1204, theaters: 229, wow: null, title: "ビリーと魔法のはじまり" },
+  { rank: 3, sales: 32629, seats: 112784, shows: 818, theaters: 228, wow: 48.6, title: "ゴジラ-0.0" },
+  { rank: 4, sales: 31383, seats: 52139, shows: 388, theaters: 210, wow: 78.4, title: "映画ちいかわ 人魚の島のひみつ" },
+  { rank: 5, sales: 17613, seats: 91308, shows: 710, theaters: 199, wow: null, title: "お姉ちゃんの翠くん" },
+  { rank: 6, sales: 13411, seats: 66551, shows: 565, theaters: 223, wow: 52.8, title: "魔法使いの夜" },
+  { rank: 7, sales: 6320, seats: 22913, shows: 198, theaters: 201, wow: 43.3, title: "ママがもうこの世界にいなくても 私の命の日記" },
+  { rank: 8, sales: 5407, seats: 35398, shows: 316, theaters: 208, wow: 29.6, title: "君の話" },
+  { rank: 9, sales: 3841, seats: 16689, shows: 130, theaters: 151, wow: 28.6, title: "装甲騎兵ボトムズ 灰色の魔女(ヘクセ) 第1作" },
+  { rank: 10, sales: 3565, seats: 18076, shows: 160, theaters: 198, wow: 45.5, title: "汝、星のごとく" },
+  { rank: 11, sales: 3011, seats: 19546, shows: 166, theaters: 182, wow: 23.6, title: "ワンダンス" },
+  { rank: 12, sales: 2755, seats: 28489, shows: 188, theaters: 104, wow: 39.1, title: "ラブル&クルー IN シアター" },
+  { rank: 13, sales: 2260, seats: 15233, shows: 135, theaters: 55, wow: null, title: "バイオレント・ナイト2" },
+  { rank: 14, sales: 2126, seats: 16905, shows: 140, theaters: 166, wow: 36.3, title: "クリスマス・キャロル/3人のゴーストたち" },
+  { rank: 15, sales: 1528, seats: 10127, shows: 82, theaters: 100, wow: 37.7, title: "呪いのスマホ" },
+  { rank: 16, sales: 1333, seats: 5107, shows: 43, theaters: 43, wow: 69.9, title: "我々は宇宙人" },
+  { rank: 17, sales: 1221, seats: 9655, shows: 91, theaters: 100, wow: 27.7, title: "このごにおよんで愛など ゲストトーク付き上映会" },
+  { rank: 18, sales: 1099, seats: 3837, shows: 35, theaters: 45, wow: null, title: "セブン" },
+  { rank: 19, sales: 1076, seats: 2770, shows: 23, theaters: 21, wow: 17.4, title: "映画「タコピーの原罪 -ありがとう、また明日-」" },
+  { rank: 20, sales: 523, seats: 721, shows: 7, theaters: 7, wow: null, title: "アイアン・メイデン:バーニング・アンビション" },
   { rank: 21, sales: 461, seats: 1953, shows: 21, theaters: 54, wow: 23.4, title: "楽園追放 心のレゾナンス" },
   { rank: 22, sales: 458, seats: 3621, shows: 34, theaters: 58, wow: 13.6, title: "ハウスメイド" },
   { rank: 23, sales: 405, seats: 2875, shows: 24, theaters: 42, wow: 24.7, title: "ないものねだりの君に光の花束を" },
-  { rank: 24, sales: 382, seats: 2772, shows: 18, theaters: 38, wow: 33.3, title: "ＳＥＶＥＮＴＥＥＮ ＷＯＲＬＤ ＴＯＵＲ 'ＮＥＷ" },
+  { rank: 24, sales: 382, seats: 2772, shows: 18, theaters: 38, wow: 33.3, title: "SEVENTEEN WORLD TOUR 'NEW" },
   { rank: 25, sales: 361, seats: 2394, shows: 18, theaters: 38, wow: 30.7, title: "アザー・マミー" }
 ];
 
-// 2026/12/04(金) 確定TOP25（mimorin2014.com/?pc 実測確定値）
+// 2026/12/04(金) 確定TOP25（mimorin2014.com/?pc 独立系を含むデイリー合算ランキング）
 const DEC04_CONFIRMED_TOP25 = [
-  { rank: 1, sales: 656770, seats: 778604, shows: 3211, theaters: 250, wow: null, title: "ＶＩＶＡＮＴ" },
+  { rank: 1, sales: 656770, seats: 778604, shows: 3211, theaters: 250, wow: null, title: "VIVANT" },
   { rank: 2, sales: 15594, seats: 179671, shows: 1150, theaters: 229, wow: null, title: "ビリーと魔法のはじまり" },
-  { rank: 3, sales: 13767, seats: 117708, shows: 841, theaters: 227, wow: 47.0, title: "ゴジラ－０．０" },
+  { rank: 3, sales: 13767, seats: 117708, shows: 841, theaters: 227, wow: 47.0, title: "ゴジラ-0.0" },
   { rank: 4, sales: 12418, seats: 92210, shows: 731, theaters: 199, wow: null, title: "お姉ちゃんの翠くん" },
   { rank: 5, sales: 4212, seats: 69554, shows: 592, theaters: 226, wow: 27.9, title: "魔法使いの夜" },
   { rank: 6, sales: 2412, seats: 36678, shows: 322, theaters: 208, wow: 14.3, title: "君の話" },
   { rank: 7, sales: 2194, seats: 24516, shows: 215, theaters: 203, wow: 31.8, title: "ママがもうこの世界にいなくても 私の命の日記" },
-  { rank: 8, sales: 1703, seats: 17166, shows: 133, theaters: 150, wow: 20.1, title: "装甲騎兵ボトムズ 灰色の魔女（ヘクセ） 第１作" },
+  { rank: 8, sales: 1703, seats: 17166, shows: 133, theaters: 150, wow: 20.1, title: "装甲騎兵ボトムズ 灰色の魔女(ヘクセ) 第1作" },
   { rank: 9, sales: 1640, seats: 28432, shows: 221, theaters: 208, wow: 59.7, title: "映画ちいかわ 人魚の島のひみつ" },
   { rank: 10, sales: 1606, seats: 18784, shows: 164, theaters: 199, wow: 38.4, title: "汝、星のごとく" },
-  { rank: 11, sales: 1543, seats: 16196, shows: 139, theaters: 55, wow: null, title: "バイオレント・ナイト２" },
+  { rank: 11, sales: 1543, seats: 16196, shows: 139, theaters: 55, wow: null, title: "バイオレント・ナイト2" },
   { rank: 12, sales: 1364, seats: 21462, shows: 186, theaters: 182, wow: 12.3, title: "ワンダンス" },
-  { rank: 13, sales: 996, seats: 16931, shows: 144, theaters: 166, wow: 31.0, title: "クリスマス・キャロル／３人のゴーストたち" },
+  { rank: 13, sales: 996, seats: 16931, shows: 144, theaters: 166, wow: 31.0, title: "クリスマス・キャロル/3人のゴーストたち" },
   { rank: 14, sales: 617, seats: 10934, shows: 86, theaters: 96, wow: 34.1, title: "呪いのスマホ" },
   { rank: 15, sales: 603, seats: 10612, shows: 97, theaters: 103, wow: 16.7, title: "このごにおよんで愛など ゲストトーク付き上映会" },
   { rank: 16, sales: 574, seats: 4325, shows: 38, theaters: 45, wow: null, title: "セブン" },
   { rank: 17, sales: 551, seats: 4836, shows: 43, theaters: 44, wow: 52.3, title: "我々は宇宙人" },
-  { rank: 18, sales: 435, seats: 947, shows: 8, theaters: 7, wow: null, title: "アイアン・メイデン：バーニング・アンビション" },
+  { rank: 18, sales: 435, seats: 947, shows: 8, theaters: 7, wow: null, title: "アイアン・メイデン:バーニング・アンビション" },
   { rank: 19, sales: 336, seats: 5495, shows: 51, theaters: 77, wow: 28.5, title: "楽園追放 心のレゾナンス" },
-  { rank: 20, sales: 334, seats: 2454, shows: 20, theaters: 19, wow: 5.7, title: "映画「タコピーの原罪 －ありがとう、また明日－」" },
-  { rank: 21, sales: 258, seats: 23334, shows: 151, theaters: 104, wow: 35.8, title: "ラブル＆クルー ＩＮ シアター" },
+  { rank: 20, sales: 334, seats: 2454, shows: 20, theaters: 19, wow: 5.7, title: "映画「タコピーの原罪 -ありがとう、また明日-」" },
+  { rank: 21, sales: 258, seats: 23334, shows: 151, theaters: 104, wow: 35.8, title: "ラブル&クルー IN シアター" },
   { rank: 22, sales: 257, seats: 4017, shows: 31, theaters: 40, wow: 28.5, title: "アザー・マミー" },
   { rank: 23, sales: 255, seats: 4072, shows: 32, theaters: 51, wow: 20.2, title: "ないものねだりの君に光の花束を" },
-  { rank: 24, sales: 247, seats: 785, shows: 5, theaters: 3, wow: 24.2, title: "劇場版 アイドルマスター ＳｉｄｅＭ Ｆ＠ＮＴＡＳＴＩＣ ＢＡＴＴＬＥ ＦＥＳ" },
-  { rank: 25, sales: 239, seats: 1336, shows: 12, theaters: 20, wow: 10.7, title: "三代目 Ｊ ＳＯＵＬ ＢＲＯＴＨＥＲＳ １５ＴＨ ＡＮＮＩＶＥＲＳＡＲＹ" }
+  { rank: 24, sales: 247, seats: 785, shows: 5, theaters: 3, wow: 24.2, title: "劇場版 アイドルマスター SideM FANTASTIC BATTLE FES" },
+  { rank: 25, sales: 239, seats: 1336, shows: 12, theaters: 20, wow: 10.7, title: "三代目 J SOUL BROTHERS 15TH ANNIVERSARY" }
 ];
 
 // 週間合算（20261128-20261204）確定TOP25
 const WEEKLY_1128_1204_TOP25 = [
-  { title: "ＶＩＶＡＮＴ", wSales: 656770, wSeats: 778604, wShows: 3211, theaters: 250, dec03: 0, dec04: 656770 },
-  { title: "ゴジラ－０．０", wSales: 255094, wSeats: 2518509, wShows: 9210, theaters: 248, dec03: 19113, dec04: 13767 },
+  { title: "VIVANT", wSales: 656770, wSeats: 778604, wShows: 3211, theaters: 250, dec03: 0, dec04: 656770 },
+  { title: "ゴジラ-0.0", wSales: 255094, wSeats: 2518509, wShows: 9210, theaters: 248, dec03: 19113, dec04: 13767 },
   { title: "魔法使いの夜", wSales: 81629, wSeats: 1637468, wShows: 8258, theaters: 248, dec03: 5419, dec04: 4212 },
   { title: "映画ちいかわ 人魚の島のひみつ", wSales: 79694, wSeats: 609299, wShows: 3514, theaters: 246, dec03: 3171, dec04: 1640 },
   { title: "君の話", wSales: 73991, wSeats: 1242354, wShows: 6677, theaters: 242, dec03: 5849, dec04: 2412 },
   { title: "ママがもうこの世界にいなくても 私の命の日記", wSales: 55766, wSeats: 510502, wShows: 3497, theaters: 237, dec03: 3898, dec04: 2194 },
-  { title: "装甲騎兵ボトムズ 灰色の魔女（ヘクセ） 第１作", wSales: 48502, wSeats: 494810, wShows: 3132, theaters: 180, dec03: 3781, dec04: 1703 },
+  { title: "装甲騎兵ボトムズ 灰色の魔女(ヘクセ) 第1作", wSales: 48502, wSeats: 494810, wShows: 3132, theaters: 180, dec03: 3781, dec04: 1703 },
   { title: "ワンダンス", wSales: 41540, wSeats: 822036, wShows: 5016, theaters: 209, dec03: 3198, dec04: 1364 },
   { title: "汝、星のごとく", wSales: 34134, wSeats: 259266, wShows: 2045, theaters: 235, dec03: 3066, dec04: 1606 },
-  { title: "クリスマス・キャロル／３人のゴーストたち", wSales: 27622, wSeats: 240191, wShows: 1963, theaters: 186, dec03: 2541, dec04: 996 },
+  { title: "クリスマス・キャロル/3人のゴーストたち", wSales: 27622, wSeats: 240191, wShows: 1963, theaters: 186, dec03: 2541, dec04: 996 },
   { title: "このごにおよんで愛など ゲストトーク付き上映会", wSales: 23020, wSeats: 371251, wShows: 2517, theaters: 119, dec03: 2195, dec04: 603 },
   { title: "ザ・ファーザー・ミスアドベンチャー・オブ・クリフ・ブース", wSales: 20646, wSeats: 120730, wShows: 395, theaters: 48, dec03: 1940, dec04: 0 },
-  { title: "ラブル＆クルー ＩＮ シアター", wSales: 17776, wSeats: 271906, wShows: 1880, theaters: 110, dec03: 710, dec04: 258 },
+  { title: "ラブル&クルー IN シアター", wSales: 17776, wSeats: 271906, wShows: 1880, theaters: 110, dec03: 710, dec04: 258 },
   { title: "ハウスメイド", wSales: 16418, wSeats: 188615, wShows: 1501, theaters: 89, dec03: 1580, dec04: 215 },
-  { title: "映画「タコピーの原罪 －ありがとう、また明日－」", wSales: 16109, wSeats: 129382, wShows: 714, theaters: 34, dec03: 1290, dec04: 334 },
+  { title: "映画「タコピーの原罪 -ありがとう、また明日-」", wSales: 16109, wSeats: 129382, wShows: 714, theaters: 34, dec03: 1290, dec04: 334 },
   { title: "ビリーと魔法のはじまり", wSales: 15594, wSeats: 179671, wShows: 1150, theaters: 229, dec03: 0, dec04: 15594 },
   { title: "呪いのスマホ", wSales: 14768, wSeats: 179898, wShows: 1306, theaters: 126, dec03: 1460, dec04: 617 },
   { title: "お姉ちゃんの翠くん", wSales: 12418, wSeats: 92210, wShows: 731, theaters: 199, dec03: 0, dec04: 12418 },
   { title: "我々は宇宙人", wSales: 9318, wSeats: 59795, wShows: 449, theaters: 58, dec03: 980, dec04: 551 },
-  { title: "踊る大捜査線 Ｎ．Ｅ．Ｗ． メトロポリスを駆け抜けろ！", wSales: 9019, wSeats: 163174, wShows: 1338, theaters: 227, dec03: 940, dec04: 210 },
+  { title: "踊る大捜査線 N.E.W. メトロポリスを駆け抜けろ!", wSales: 9019, wSeats: 163174, wShows: 1338, theaters: 227, dec03: 940, dec04: 210 },
   { title: "ないものねだりの君に光の花束を", wSales: 8920, wSeats: 175403, wShows: 1419, theaters: 147, dec03: 920, dec04: 255 },
   { title: "青春ブタ野郎はディアフレンドの夢を見ない", wSales: 8713, wSeats: 63441, wShows: 491, theaters: 96, dec03: 890, dec04: 195 },
-  { title: "三代目 Ｊ ＳＯＵＬ ＢＲＯＴＨＥＲＳ １５ＴＨ ＡＮＮＩＶＥＲＳＡＲＹ", wSales: 8605, wSeats: 74486, wShows: 518, theaters: 51, dec03: 880, dec04: 239 },
+  { title: "三代目 J SOUL BROTHERS 15TH ANNIVERSARY", wSales: 8605, wSeats: 74486, wShows: 518, theaters: 51, dec03: 880, dec04: 239 },
   { title: "バイオハザード", wSales: 8572, wSeats: 99164, wShows: 703, theaters: 161, dec03: 865, dec04: 185 },
   { title: "うるわしの宵の月", wSales: 8468, wSeats: 105790, wShows: 874, theaters: 145, dec03: 850, dec04: 180 }
 ];
@@ -417,7 +446,7 @@ function buildSeedDatabase() {
   };
 
   WEEKLY_1128_1204_TOP25.forEach(m => {
-    if (m.title === "ＶＩＶＡＮＴ" || m.title === "ビリーと魔法のはじまり" || m.title === "お姉ちゃんの翠くん") {
+    if (m.title === "VIVANT" || m.title === "ビリーと魔法のはじまり" || m.title === "お姉ちゃんの翠くん") {
       return;
     }
     const remSales = m.wSales - m.dec03 - m.dec04;
@@ -469,10 +498,10 @@ function buildSeedDatabase() {
   const fillerTitles = [
     "楽園追放 心のレゾナンス",
     "我々は宇宙人",
-    "ガス人間第１号",
+    "ガス人間第1号",
     "国宝",
     "劇場版「鬼滅の刃」無限城編 第一章",
-    "秒速５センチメートル 実写版",
+    "秒速5センチメートル 実写版",
     "劇場版『チェンソーマン レゼ篇』"
   ];
 
@@ -500,19 +529,9 @@ function buildSeedDatabase() {
     };
   });
 
-  // 12/04(金) 確定TOP25
-  db["2026-12-04"] = {
-    dow: "金",
-    source: "確定TOP25",
-    items: DEC04_CONFIRMED_TOP25
-  };
-
-  // 12/05(土) 実測TOP25
-  db["2026-12-05"] = {
-    dow: "土",
-    source: "実測TOP25",
-    items: DEC05_CONFIRMED_TOP25
-  };
+  db["2026-12-04"] = { dow: "金", source: "確定TOP25", items: DEC04_CONFIRMED_TOP25 };
+  db["2026-12-05"] = { dow: "土", source: "確定TOP25", items: DEC05_CONFIRMED_TOP25 };
+  db["2026-12-06"] = { dow: "日", source: "実測TOP25", items: DEC06_CONFIRMED_TOP25 };
 
   const earlyDays = [
     { date: "2026-11-13", dow: "金", mult: 0.52, chiikawaMult: 0.14, isW1: true, isW2: false, isW3: false },
@@ -533,34 +552,34 @@ function buildSeedDatabase() {
   ];
 
   const basePool = [
-    { title: "ゴジラ－０．０", base: 138000, seatsBase: 410000, showsBase: 1720, theaters: 250, minStage: 1 },
+    { title: "ゴジラ-0.0", base: 138000, seatsBase: 410000, showsBase: 1720, theaters: 250, minStage: 1 },
     { title: "魔法使いの夜", base: 56000, seatsBase: 405000, showsBase: 1850, theaters: 248, minStage: 2 },
     { title: "ママがもうこの世界にいなくても 私の命の日記", base: 31500, seatsBase: 112000, showsBase: 720, theaters: 238, minStage: 1 },
     { title: "映画ちいかわ 人魚の島のひみつ", base: 21500, seatsBase: 92000, showsBase: 540, theaters: 246, minStage: 1 },
-    { title: "装甲騎兵ボトムズ 灰色の魔女（ヘクセ） 第１作", base: 26800, seatsBase: 165000, showsBase: 980, theaters: 180, minStage: 2 },
+    { title: "装甲騎兵ボトムズ 灰色の魔女(ヘクセ) 第1作", base: 26800, seatsBase: 165000, showsBase: 980, theaters: 180, minStage: 2 },
     { title: "君の話", base: 24500, seatsBase: 195000, showsBase: 1050, theaters: 242, minStage: 3 },
     { title: "汝、星のごとく", base: 18200, seatsBase: 76000, showsBase: 510, theaters: 236, minStage: 1 },
     { title: "楽園追放 心のレゾナンス", base: 16400, seatsBase: 89000, showsBase: 590, theaters: 168, minStage: 1 },
     { title: "ワンダンス", base: 15200, seatsBase: 135000, showsBase: 810, theaters: 209, minStage: 3 },
-    { title: "クリスマス・キャロル／３人のゴーストたち", base: 14800, seatsBase: 84000, showsBase: 560, theaters: 188, minStage: 1 },
+    { title: "クリスマス・キャロル/3人のゴーストたち", base: 14800, seatsBase: 84000, showsBase: 560, theaters: 188, minStage: 1 },
     { title: "呪いのスマホ", base: 11900, seatsBase: 78000, showsBase: 520, theaters: 154, minStage: 1 },
     { title: "負けへんで", base: 10600, seatsBase: 68000, showsBase: 460, theaters: 162, minStage: 1 },
     { title: "ないものねだりの君に光の花束を", base: 11400, seatsBase: 94000, showsBase: 640, theaters: 148, minStage: 2 },
-    { title: "ラブル＆クルー ＩＮ シアター", base: 9800, seatsBase: 82000, showsBase: 530, theaters: 112, minStage: 2 },
-    { title: "映画「タコピーの原罪 －ありがとう、また明日－」", base: 8600, seatsBase: 26000, showsBase: 165, theaters: 34, minStage: 3 },
+    { title: "ラブル&クルー IN シアター", base: 9800, seatsBase: 82000, showsBase: 530, theaters: 112, minStage: 2 },
+    { title: "映画「タコピーの原罪 -ありがとう、また明日-」", base: 8600, seatsBase: 26000, showsBase: 165, theaters: 34, minStage: 3 },
     { title: "このごにおよんで愛など ゲストトーク付き上映会", base: 7900, seatsBase: 62000, showsBase: 410, theaters: 119, minStage: 3 },
     { title: "バイオハザード", base: 7400, seatsBase: 54000, showsBase: 360, theaters: 164, minStage: 1 },
     { title: "うるわしの宵の月", base: 6800, seatsBase: 49000, showsBase: 340, theaters: 148, minStage: 1 },
     { title: "ハウスメイド", base: 6100, seatsBase: 46000, showsBase: 310, theaters: 92, minStage: 1 },
-    { title: "踊る大捜査線 Ｎ．Ｅ．Ｗ． メトロポリスを駆け抜けろ！", base: 5200, seatsBase: 52000, showsBase: 370, theaters: 228, minStage: 1 },
+    { title: "踊る大捜査線 N.E.W. メトロポリスを駆け抜けろ!", base: 5200, seatsBase: 52000, showsBase: 370, theaters: 228, minStage: 1 },
     { title: "青春ブタ野郎はディアフレンドの夢を見ない", base: 4600, seatsBase: 28000, showsBase: 195, theaters: 98, minStage: 1 },
     { title: "国宝", base: 3900, seatsBase: 22000, showsBase: 155, theaters: 120, minStage: 1 },
     { title: "劇場版「鬼滅の刃」無限城編 第一章", base: 3500, seatsBase: 21000, showsBase: 145, theaters: 115, minStage: 1 },
-    { title: "秒速５センチメートル 実写版", base: 3100, seatsBase: 19500, showsBase: 138, theaters: 110, minStage: 1 },
+    { title: "秒速5センチメートル 実写版", base: 3100, seatsBase: 19500, showsBase: 138, theaters: 110, minStage: 1 },
     { title: "劇場版『チェンソーマン レゼ篇』", base: 2800, seatsBase: 18000, showsBase: 130, theaters: 105, minStage: 1 },
-    { title: "もののけ姫 ４Ｋデジタルリマスター", base: 2450, seatsBase: 15500, showsBase: 110, theaters: 82, minStage: 1 },
+    { title: "もののけ姫 4Kデジタルリマスター", base: 2450, seatsBase: 15500, showsBase: 110, theaters: 82, minStage: 1 },
     { title: "爆弾", base: 2150, seatsBase: 16000, showsBase: 115, theaters: 94, minStage: 1 },
-    { title: "プレデター：バッドランド", base: 1900, seatsBase: 14500, showsBase: 102, theaters: 88, minStage: 1 },
+    { title: "プレデター:バッドランド", base: 1900, seatsBase: 14500, showsBase: 102, theaters: 88, minStage: 1 },
     { title: "映画 すみっコぐらし 空の王国とふたりのコ", base: 1700, seatsBase: 13800, showsBase: 98, theaters: 96, minStage: 1 }
   ];
 
@@ -572,14 +591,12 @@ function buildSeedDatabase() {
       .filter(m => m.minStage <= stage)
       .map(m => {
         let factor = d.mult * decay;
-        if (m.title.includes("ちいかわ")) {
-          factor = d.chiikawaMult;
-        }
+        if (m.title.includes("ちいかわ")) factor = d.chiikawaMult;
         if (m.minStage === 2 && d.date === "2026-11-20") factor *= 1.35;
         if (m.minStage === 3 && d.date === "2026-11-27") factor *= 1.30;
 
         let sales = Math.round(m.base * factor);
-        if (m.title === "ゴジラ－０．０") {
+        if (m.title === "ゴジラ-0.0") {
           if (d.date === "2026-11-14") sales = 144810;
           if (d.date === "2026-11-15") sales = 154513;
           if (d.date === "2026-11-21") sales = 93105;
@@ -621,7 +638,7 @@ function buildSeedDatabase() {
 // 2. アプリ状態管理 & GitHub JSON 自動連携（25作品保護ロジック搭載）
 // ============================================================================
 let database = {};
-let selectedDate = "2026-12-05";
+let selectedDate = "2026-12-06";
 let activeRange = "all";
 let selectedMovies = new Set();
 let trendLogScale = false;
@@ -650,7 +667,6 @@ function initDatabase() {
         const entry = parsed[dt];
         if (!entry || !Array.isArray(entry.items)) return;
         const baseItems = database[dt]?.items || [];
-        // 基準データより作品数が少ない不完全データでは上書きしない
         if (entry.items.length >= baseItems.length) {
           database[dt] = entry;
         }
@@ -694,7 +710,7 @@ async function syncFromGitHubJson(manual = false) {
 
       const existing = database[dateKey];
       if (existing && Array.isArray(existing.items)) {
-        // 既に25作品ある日に、少ない件数（10件等）が来た場合は既存の25作品を維持しつつ上位を補完
+        // 既に25作品ある日に少ない件数が来た場合は、25件を維持しつつ上位のみ最新値へ更新
         if (normalizedRemoteItems.length < existing.items.length) {
           const rankMap = new Map(existing.items.map(x => [x.rank, x]));
           normalizedRemoteItems.forEach(r => rankMap.set(r.rank, r));
@@ -1113,7 +1129,7 @@ function parsePastedText() {
 
   const lines = raw.split(/\r?\n/).map(l => l.trim()).filter(Boolean);
   const headerRe = /（独立系を含む）デイリー合算ランキング(?:（(\d+時中間集計)）)?：(\d{8})\(([日月火水木金土])\)/;
-  const rowRe = /^\*?(\d+)\s+\*?([\d,]+)\s+\*?([\d,]+)\s+\*?([\d,]+)\s+\*?([\d,]+)\s+(\*{6}|\*?[\d.]+%)\s+(.+)$/;
+  const rowRe = /^\**(\d+)\s+\**([\d,]+)\s+\**([\d,]+)\s+\**([\d,]+)\s+\**([\d,]+)\s+(\*+|\**[\d.]+%)\s+(.+)$/;
 
   let curDate = null;
   let updatedCount = 0;
@@ -1143,7 +1159,7 @@ function parsePastedText() {
             seats: parseInt(mr[3].replace(/,/g, ""), 10),
             shows: parseInt(mr[4].replace(/,/g, ""), 10),
             theaters: parseInt(mr[5].replace(/,/g, ""), 10),
-            wow: mr[6].includes("*") ? null : parseFloat(mr[6].replace("%", "")),
+            wow: mr[6].replace(/[*%]/g, "") ? parseFloat(mr[6].replace(/[*%]/g, "")) : null,
             title: normalizeTitle(mr[7])
           });
         }
@@ -1166,7 +1182,7 @@ function resetLocalStorageData() {
   localStorage.removeItem(STORAGE_KEY);
   initDatabase();
   refreshAllViews();
-  document.getElementById("pasteResultMsg").textContent = "初期状態（11/13〜12/05 全日TOP25）にリセットしました。";
+  document.getElementById("pasteResultMsg").textContent = "初期状態（11/13〜12/06 全日TOP25）にリセットしました。";
 }
 
 function exportAllJson() {
