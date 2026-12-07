@@ -271,5 +271,236 @@
         "title": "お姉ちゃんの翠くん"
       }
     ]
+  },
+  "2026-12-06": {
+    "dow": "日",
+    "source": "確定",
+    "items": [
+      {
+        "rank": 1,
+        "sales": 667517,
+        "seats": 737127,
+        "shows": 3011,
+        "theaters": 248,
+        "wow": null,
+        "title": "VIVANT"
+      },
+      {
+        "rank": 2,
+        "sales": 55826,
+        "seats": 196952,
+        "shows": 1275,
+        "theaters": 229,
+        "wow": null,
+        "title": "ビリーと魔法のはじまり"
+      },
+      {
+        "rank": 3,
+        "sales": 42848,
+        "seats": 120034,
+        "shows": 863,
+        "theaters": 228,
+        "wow": 61.8,
+        "title": "ゴジラ-0.0"
+      },
+      {
+        "rank": 4,
+        "sales": 17846,
+        "seats": 53422,
+        "shows": 394,
+        "theaters": 209,
+        "wow": 89.9,
+        "title": "映画ちいかわ 人魚の島のひみつ"
+      },
+      {
+        "rank": 5,
+        "sales": 12149,
+        "seats": 95985,
+        "shows": 777,
+        "theaters": 199,
+        "wow": null,
+        "title": "お姉ちゃんの翠くん"
+      },
+      {
+        "rank": 6,
+        "sales": 9601,
+        "seats": 72478,
+        "shows": 609,
+        "theaters": 223,
+        "wow": 48.9,
+        "title": "魔法使いの夜"
+      },
+      {
+        "rank": 7,
+        "sales": 9585,
+        "seats": 25743,
+        "shows": 215,
+        "theaters": 203,
+        "wow": 51.1,
+        "title": "ママがもうこの世界にいなくても 私の命の日記"
+      },
+      {
+        "rank": 8,
+        "sales": 6541,
+        "seats": 40938,
+        "shows": 351,
+        "theaters": 207,
+        "wow": 33.0,
+        "title": "君の話"
+      },
+      {
+        "rank": 9,
+        "sales": 5706,
+        "seats": 28900,
+        "shows": 189,
+        "theaters": 104,
+        "wow": 71.4,
+        "title": "ラブル&クルー IN シアター"
+      },
+      {
+        "rank": 10,
+        "sales": 4025,
+        "seats": 19191,
+        "shows": 165,
+        "theaters": 198,
+        "wow": 48.4,
+        "title": "汝、星のごとく"
+      },
+      {
+        "rank": 11,
+        "sales": 3588,
+        "seats": 22627,
+        "shows": 196,
+        "theaters": 182,
+        "wow": 34.4,
+        "title": "ワンダンス"
+      },
+      {
+        "rank": 12,
+        "sales": 3434,
+        "seats": 21258,
+        "shows": 155,
+        "theaters": 151,
+        "wow": 32.6,
+        "title": "装甲騎兵ボトムズ 灰色の魔女(ヘクセ) 第1作"
+      },
+      {
+        "rank": 13,
+        "sales": 2546,
+        "seats": 18228,
+        "shows": 146,
+        "theaters": 165,
+        "wow": 43.8,
+        "title": "クリスマス・キャロル/3人のゴーストたち"
+      },
+      {
+        "rank": 14,
+        "sales": 2373,
+        "seats": 11906,
+        "shows": 93,
+        "theaters": 99,
+        "wow": 48.3,
+        "title": "呪いのスマホ"
+      },
+      {
+        "rank": 15,
+        "sales": 2066,
+        "seats": 3436,
+        "shows": 31,
+        "theaters": 31,
+        "wow": null,
+        "title": "いれいす Summer Tour 2026 Irregular Vacation"
+      },
+      {
+        "rank": 16,
+        "sales": 1941,
+        "seats": 17708,
+        "shows": 148,
+        "theaters": 55,
+        "wow": null,
+        "title": "バイオレント・ナイト2"
+      },
+      {
+        "rank": 17,
+        "sales": 1515,
+        "seats": 4952,
+        "shows": 43,
+        "theaters": 43,
+        "wow": 71.0,
+        "title": "我々は宇宙人"
+      },
+      {
+        "rank": 18,
+        "sales": 1204,
+        "seats": 3498,
+        "shows": 27,
+        "theaters": 22,
+        "wow": 26.5,
+        "title": "映画「タコピーの原罪 -ありがとう、また明日-」"
+      },
+      {
+        "rank": 19,
+        "sales": 1158,
+        "seats": 10347,
+        "shows": 90,
+        "theaters": 102,
+        "wow": 27.9,
+        "title": "このごにおよんで愛など ゲストトーク付き上映会"
+      },
+      {
+        "rank": 20,
+        "sales": 918,
+        "seats": 4634,
+        "shows": 41,
+        "theaters": 45,
+        "wow": null,
+        "title": "セブン"
+      },
+      {
+        "rank": 21,
+        "sales": 685,
+        "seats": 2175,
+        "shows": 17,
+        "theaters": 21,
+        "wow": 31.9,
+        "title": "三代目J SOUL BROTHERS 15TH ANNIVERSARY"
+      },
+      {
+        "rank": 22,
+        "sales": 620,
+        "seats": 5759,
+        "shows": 54,
+        "theaters": 73,
+        "wow": 30.7,
+        "title": "踊る大捜査線 N.E.W. メトロポリスを駆け抜けろ!"
+      },
+      {
+        "rank": 23,
+        "sales": 581,
+        "seats": 4244,
+        "shows": 33,
+        "theaters": 39,
+        "wow": 34.7,
+        "title": "アザー・マミー"
+      },
+      {
+        "rank": 24,
+        "sales": 533,
+        "seats": 4917,
+        "shows": 35,
+        "theaters": 38,
+        "wow": 35.0,
+        "title": "SEVENTEEN WORLD TOUR ’NEW"
+      },
+      {
+        "rank": 25,
+        "sales": 531,
+        "seats": 5461,
+        "shows": 48,
+        "theaters": 58,
+        "wow": 14.4,
+        "title": "ハウスメイド"
+      }
+    ]
   }
 }
