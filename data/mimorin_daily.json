@@ -733,5 +733,236 @@
         "title": "GROTESQQQUE -グロテスク-"
       }
     ]
+  },
+  "2026-12-09": {
+    "dow": "水",
+    "source": "14時中間集計",
+    "items": [
+      {
+        "rank": 1,
+        "sales": 148144,
+        "seats": 299533,
+        "shows": 1120,
+        "theaters": 247,
+        "wow": null,
+        "title": "VIVANT"
+      },
+      {
+        "rank": 2,
+        "sales": 9259,
+        "seats": 63413,
+        "shows": 427,
+        "theaters": 224,
+        "wow": 85.6,
+        "title": "ゴジラ-0.0"
+      },
+      {
+        "rank": 3,
+        "sales": 4541,
+        "seats": 93958,
+        "shows": 570,
+        "theaters": 225,
+        "wow": null,
+        "title": "ビリーと魔法のはじまり"
+      },
+      {
+        "rank": 4,
+        "sales": 2324,
+        "seats": 49923,
+        "shows": 380,
+        "theaters": 196,
+        "wow": null,
+        "title": "お姉ちゃんの翠くん"
+      },
+      {
+        "rank": 5,
+        "sales": 1815,
+        "seats": 19781,
+        "shows": 145,
+        "theaters": 206,
+        "wow": 107.6,
+        "title": "映画ちいかわ 人魚の島のひみつ"
+      },
+      {
+        "rank": 6,
+        "sales": 1596,
+        "seats": 34959,
+        "shows": 269,
+        "theaters": 222,
+        "wow": 66.4,
+        "title": "魔法使いの夜"
+      },
+      {
+        "rank": 7,
+        "sales": 1591,
+        "seats": 22587,
+        "shows": 191,
+        "theaters": 205,
+        "wow": 47.7,
+        "title": "君の話"
+      },
+      {
+        "rank": 8,
+        "sales": 1018,
+        "seats": 10439,
+        "shows": 84,
+        "theaters": 162,
+        "wow": 68.6,
+        "title": "クリスマス・キャロル/3人のゴーストたち"
+      },
+      {
+        "rank": 9,
+        "sales": 1014,
+        "seats": 12019,
+        "shows": 100,
+        "theaters": 206,
+        "wow": 89.9,
+        "title": "汝、星のごとく"
+      },
+      {
+        "rank": 10,
+        "sales": 887,
+        "seats": 12202,
+        "shows": 101,
+        "theaters": 201,
+        "wow": 63.1,
+        "title": "ママがもうこの世界にいなくても 私の命の日記"
+      },
+      {
+        "rank": 11,
+        "sales": 768,
+        "seats": 11000,
+        "shows": 95,
+        "theaters": 180,
+        "wow": 41.9,
+        "title": "ワンダンス"
+      },
+      {
+        "rank": 12,
+        "sales": 694,
+        "seats": 8721,
+        "shows": 73,
+        "theaters": 54,
+        "wow": null,
+        "title": "バイオレント・ナイト2"
+      },
+      {
+        "rank": 13,
+        "sales": 619,
+        "seats": 8621,
+        "shows": 55,
+        "theaters": 146,
+        "wow": 31.0,
+        "title": "装甲騎兵ボトムズ 灰色の魔女(ヘクセ) 第1作"
+      },
+      {
+        "rank": 14,
+        "sales": 582,
+        "seats": 7917,
+        "shows": 71,
+        "theaters": 101,
+        "wow": 38.0,
+        "title": "このごにおよんで愛など ゲストトーク付き上映会"
+      },
+      {
+        "rank": 15,
+        "sales": 338,
+        "seats": 2146,
+        "shows": 16,
+        "theaters": 45,
+        "wow": 119.4,
+        "title": "我々は宇宙人"
+      },
+      {
+        "rank": 16,
+        "sales": 329,
+        "seats": 8402,
+        "shows": 61,
+        "theaters": 126,
+        "wow": 82.2,
+        "title": "ないものねだりの君に光の花束を"
+      },
+      {
+        "rank": 17,
+        "sales": 319,
+        "seats": 4200,
+        "shows": 39,
+        "theaters": 84,
+        "wow": 50.7,
+        "title": "踊る大捜査線 N.E.W. メトロポリスを駆け抜けろ!"
+      },
+      {
+        "rank": 18,
+        "sales": 300,
+        "seats": 2815,
+        "shows": 10,
+        "theaters": 25,
+        "wow": 27.8,
+        "title": "ザ・ファーザー・ミスアドベンチャー・オブ・クリフ・ブース"
+      },
+      {
+        "rank": 19,
+        "sales": 298,
+        "seats": 7255,
+        "shows": 56,
+        "theaters": 75,
+        "wow": 41.2,
+        "title": "負けへんで"
+      },
+      {
+        "rank": 20,
+        "sales": 278,
+        "seats": 2923,
+        "shows": 25,
+        "theaters": 44,
+        "wow": null,
+        "title": "セブン"
+      },
+      {
+        "rank": 21,
+        "sales": 273,
+        "seats": 24994,
+        "shows": 115,
+        "theaters": 102,
+        "wow": 79.4,
+        "title": "ラブル&クルー IN シアター"
+      },
+      {
+        "rank": 22,
+        "sales": 230,
+        "seats": 3577,
+        "shows": 32,
+        "theaters": 57,
+        "wow": 29.7,
+        "title": "ハウスメイド"
+      },
+      {
+        "rank": 23,
+        "sales": 190,
+        "seats": 4557,
+        "shows": 33,
+        "theaters": 77,
+        "wow": 133.8,
+        "title": "GROTESQQQUE -グロテスク-"
+      },
+      {
+        "rank": 24,
+        "sales": 178,
+        "seats": 2257,
+        "shows": 16,
+        "theaters": 21,
+        "wow": 52.2,
+        "title": "映画「タコピーの原罪 -ありがとう、また明日-」"
+      },
+      {
+        "rank": 25,
+        "sales": 177,
+        "seats": 4303,
+        "shows": 26,
+        "theaters": 57,
+        "wow": 75.6,
+        "title": "アザー・マミー"
+      }
+    ]
   }
 }
