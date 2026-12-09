@@ -964,5 +964,236 @@
         "title": "アザー・マミー"
       }
     ]
+  },
+  "2026-12-08": {
+    "dow": "火",
+    "source": "確定",
+    "items": [
+      {
+        "rank": 1,
+        "sales": 269492,
+        "seats": 706509,
+        "shows": 2702,
+        "theaters": 250,
+        "wow": null,
+        "title": "VIVANT"
+      },
+      {
+        "rank": 2,
+        "sales": 14111,
+        "seats": 146475,
+        "shows": 992,
+        "theaters": 227,
+        "wow": 38.5,
+        "title": "ゴジラ-0.0"
+      },
+      {
+        "rank": 3,
+        "sales": 7931,
+        "seats": 211292,
+        "shows": 1311,
+        "theaters": 228,
+        "wow": null,
+        "title": "ビリーと魔法のはじまり"
+      },
+      {
+        "rank": 4,
+        "sales": 3788,
+        "seats": 117883,
+        "shows": 902,
+        "theaters": 198,
+        "wow": null,
+        "title": "お姉ちゃんの翠くん"
+      },
+      {
+        "rank": 5,
+        "sales": 3473,
+        "seats": 89531,
+        "shows": 708,
+        "theaters": 222,
+        "wow": 29.3,
+        "title": "魔法使いの夜"
+      },
+      {
+        "rank": 6,
+        "sales": 2805,
+        "seats": 50867,
+        "shows": 426,
+        "theaters": 207,
+        "wow": 23.8,
+        "title": "君の話"
+      },
+      {
+        "rank": 7,
+        "sales": 2764,
+        "seats": 38212,
+        "shows": 277,
+        "theaters": 207,
+        "wow": 43.1,
+        "title": "映画ちいかわ 人魚の島のひみつ"
+      },
+      {
+        "rank": 8,
+        "sales": 2343,
+        "seats": 33730,
+        "shows": 271,
+        "theaters": 205,
+        "wow": 36.3,
+        "title": "ママがもうこの世界にいなくても 私の命の日記"
+      },
+      {
+        "rank": 9,
+        "sales": 2119,
+        "seats": 25267,
+        "shows": 210,
+        "theaters": 209,
+        "wow": 35.5,
+        "title": "汝、星のごとく"
+      },
+      {
+        "rank": 10,
+        "sales": 1781,
+        "seats": 26151,
+        "shows": 176,
+        "theaters": 150,
+        "wow": 19.4,
+        "title": "装甲騎兵ボトムズ 灰色の魔女(ヘクセ) 第1作"
+      },
+      {
+        "rank": 11,
+        "sales": 1452,
+        "seats": 19206,
+        "shows": 158,
+        "theaters": 165,
+        "wow": 23.8,
+        "title": "クリスマス・キャロル/3人のゴーストたち"
+      },
+      {
+        "rank": 12,
+        "sales": 1348,
+        "seats": 29704,
+        "shows": 242,
+        "theaters": 182,
+        "wow": 22.5,
+        "title": "ワンダンス"
+      },
+      {
+        "rank": 13,
+        "sales": 1248,
+        "seats": 19686,
+        "shows": 165,
+        "theaters": 54,
+        "wow": null,
+        "title": "バイオレント・ナイト2"
+      },
+      {
+        "rank": 14,
+        "sales": 1019,
+        "seats": 10907,
+        "shows": 75,
+        "theaters": 76,
+        "wow": 74.8,
+        "title": "青春ブタ野郎はディアフレンドの夢を見ない"
+      },
+      {
+        "rank": 15,
+        "sales": 822,
+        "seats": 14550,
+        "shows": 124,
+        "theaters": 104,
+        "wow": 14.5,
+        "title": "このごにおよんで愛など ゲストトーク付き上映会"
+      },
+      {
+        "rank": 16,
+        "sales": 647,
+        "seats": 14255,
+        "shows": 103,
+        "theaters": 106,
+        "wow": 44.6,
+        "title": "呪いのスマホ"
+      },
+      {
+        "rank": 17,
+        "sales": 643,
+        "seats": 16961,
+        "shows": 128,
+        "theaters": 129,
+        "wow": 41.0,
+        "title": "ないものねだりの君に光の花束を"
+      },
+      {
+        "rank": 18,
+        "sales": 637,
+        "seats": 7067,
+        "shows": 24,
+        "theaters": 25,
+        "wow": 19.9,
+        "title": "ザ・ファーザー・ミスアドベンチャー・オブ・クリフ・ブース"
+      },
+      {
+        "rank": 19,
+        "sales": 623,
+        "seats": 5934,
+        "shows": 46,
+        "theaters": 46,
+        "wow": 32.6,
+        "title": "我々は宇宙人"
+      },
+      {
+        "rank": 20,
+        "sales": 496,
+        "seats": 935,
+        "shows": 5,
+        "theaters": 4,
+        "wow": 47.6,
+        "title": "mentor"
+      },
+      {
+        "rank": 21,
+        "sales": 475,
+        "seats": 6077,
+        "shows": 51,
+        "theaters": 45,
+        "wow": null,
+        "title": "セブン"
+      },
+      {
+        "rank": 22,
+        "sales": 468,
+        "seats": 8952,
+        "shows": 58,
+        "theaters": 59,
+        "wow": 36.1,
+        "title": "アザー・マミー"
+      },
+      {
+        "rank": 23,
+        "sales": 464,
+        "seats": 11071,
+        "shows": 82,
+        "theaters": 83,
+        "wow": 71.2,
+        "title": "GROTESQQQUE -グロテスク-"
+      },
+      {
+        "rank": 24,
+        "sales": 462,
+        "seats": 13282,
+        "shows": 109,
+        "theaters": 114,
+        "wow": 32.5,
+        "title": "楽園追放 心のレゾナンス"
+      },
+      {
+        "rank": 25,
+        "sales": 410,
+        "seats": 8368,
+        "shows": 70,
+        "theaters": 58,
+        "wow": 12.4,
+        "title": "ハウスメイド"
+      }
+    ]
   }
 }
