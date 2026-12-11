@@ -1,191 +1,464 @@
-import json
-import os
-import re
-import unicodedata
-import urllib.parse
-import urllib.request
-from bs4 import BeautifulSoup
-
-TARGET_URL = "https://mimorin2014.com/?pc"
-DATA_FILE = "data/mimorin_daily.json"
-
-
-def normalize_title(title: str) -> str:
-    t = unicodedata.normalize("NFKC", title).strip()
-    return re.sub(r"\s+", " ", t)
-
-
-def clean_int(val: str) -> int:
-    digits = re.sub(r"[^\d]", "", val)
-    return int(digits) if digits else 0
-
-
-def parse_wow(val: str):
-    cleaned = re.sub(r"[^\d.]", "", val)
-    if re.match(r"^\d+(\.\d+)?$", cleaned):
-        return float(cleaned)
-    return None
-
-
-def decode_html(raw_bytes: bytes, header_charset) -> str:
-    for enc in [header_charset, "utf-8", "euc_jp", "cp932"]:
-        if not enc:
-            continue
-        try:
-            text = raw_bytes.decode(enc)
-            if "興行収入" in text or "ランキング" in text:
-                return text
-        except Exception:
-            continue
-    return raw_bytes.decode("utf-8", errors="ignore")
-
-
-def fetch_html_with_fallback() -> str:
-    encoded = urllib.parse.quote(TARGET_URL, safe="")
-    candidates = [
-        ("direct", TARGET_URL),
-        ("allorigins", f"https://api.allorigins.win/raw?url={encoded}"),
-        ("codetabs", f"https://api.codetabs.com/v1/proxy?quest={encoded}"),
+{
+  "2026-12-10": {
+    "dow": "木",
+    "source": "確定",
+    "items": [
+      {
+        "rank": 1,
+        "sales": 214051,
+        "seats": 687822,
+        "shows": 2612,
+        "theaters": 250,
+        "wow": null,
+        "title": "VIVANT"
+      },
+      {
+        "rank": 2,
+        "sales": 14585,
+        "seats": 141703,
+        "shows": 959,
+        "theaters": 227,
+        "wow": 76.3,
+        "title": "ゴジラ-0.0"
+      },
+      {
+        "rank": 3,
+        "sales": 7398,
+        "seats": 206157,
+        "shows": 1283,
+        "theaters": 228,
+        "wow": null,
+        "title": "ビリーと魔法のはじまり"
+      },
+      {
+        "rank": 4,
+        "sales": 3848,
+        "seats": 116512,
+        "shows": 889,
+        "theaters": 198,
+        "wow": null,
+        "title": "お姉ちゃんの翠くん"
+      },
+      {
+        "rank": 5,
+        "sales": 3301,
+        "seats": 88119,
+        "shows": 698,
+        "theaters": 225,
+        "wow": 60.9,
+        "title": "魔法使いの夜"
+      },
+      {
+        "rank": 6,
+        "sales": 3079,
+        "seats": 49415,
+        "shows": 413,
+        "theaters": 207,
+        "wow": 52.6,
+        "title": "君の話"
+      },
+      {
+        "rank": 7,
+        "sales": 2556,
+        "seats": 37288,
+        "shows": 272,
+        "theaters": 207,
+        "wow": 80.6,
+        "title": "映画ちいかわ 人魚の島のひみつ"
+      },
+      {
+        "rank": 8,
+        "sales": 2357,
+        "seats": 25534,
+        "shows": 210,
+        "theaters": 209,
+        "wow": 76.9,
+        "title": "汝、星のごとく"
+      },
+      {
+        "rank": 9,
+        "sales": 2262,
+        "seats": 32361,
+        "shows": 260,
+        "theaters": 204,
+        "wow": 58.0,
+        "title": "ママがもうこの世界にいなくても 私の命の日記"
+      },
+      {
+        "rank": 10,
+        "sales": 1571,
+        "seats": 25938,
+        "shows": 173,
+        "theaters": 149,
+        "wow": 41.5,
+        "title": "装甲騎兵ボトムズ 灰色の魔女(ヘクセ) 第1作"
+      },
+      {
+        "rank": 11,
+        "sales": 1558,
+        "seats": 29775,
+        "shows": 241,
+        "theaters": 182,
+        "wow": 48.7,
+        "title": "ワンダンス"
+      },
+      {
+        "rank": 12,
+        "sales": 1482,
+        "seats": 19085,
+        "shows": 157,
+        "theaters": 165,
+        "wow": 58.3,
+        "title": "クリスマス・キャロル/3人のゴーストたち"
+      },
+      {
+        "rank": 13,
+        "sales": 1403,
+        "seats": 2692,
+        "shows": 22,
+        "theaters": 22,
+        "wow": 133.0,
+        "title": "mentor"
+      },
+      {
+        "rank": 14,
+        "sales": 1239,
+        "seats": 3674,
+        "shows": 36,
+        "theaters": 36,
+        "wow": 1998.4,
+        "title": "(抱っこdeシネマ)22年目の告白-私が殺人犯です-"
+      },
+      {
+        "rank": 15,
+        "sales": 947,
+        "seats": 19398,
+        "shows": 161,
+        "theaters": 54,
+        "wow": null,
+        "title": "バイオレント・ナイト2"
+      },
+      {
+        "rank": 16,
+        "sales": 943,
+        "seats": 16633,
+        "shows": 124,
+        "theaters": 127,
+        "wow": 88.7,
+        "title": "ないものねだりの君に光の花束を"
+      },
+      {
+        "rank": 17,
+        "sales": 908,
+        "seats": 11325,
+        "shows": 76,
+        "theaters": 78,
+        "wow": 148.4,
+        "title": "青春ブタ野郎はディアフレンドの夢を見ない"
+      },
+      {
+        "rank": 18,
+        "sales": 790,
+        "seats": 13239,
+        "shows": 115,
+        "theaters": 104,
+        "wow": 36.0,
+        "title": "このごにおよんで愛など ゲストトーク付き上映会"
+      },
+      {
+        "rank": 19,
+        "sales": 731,
+        "seats": 7069,
+        "shows": 24,
+        "theaters": 25,
+        "wow": 39.9,
+        "title": "ザ・ファーザー・ミスアドベンチャー・オブ・クリフ・ブース"
+      },
+      {
+        "rank": 20,
+        "sales": 708,
+        "seats": 8625,
+        "shows": 77,
+        "theaters": 86,
+        "wow": 67.2,
+        "title": "踊る大捜査線 N.E.W. メトロポリスを駆け抜けろ!"
+      },
+      {
+        "rank": 21,
+        "sales": 660,
+        "seats": 14077,
+        "shows": 102,
+        "theaters": 106,
+        "wow": 69.8,
+        "title": "呪いのスマホ"
+      },
+      {
+        "rank": 22,
+        "sales": 638,
+        "seats": 6160,
+        "shows": 46,
+        "theaters": 46,
+        "wow": 77.7,
+        "title": "我々は宇宙人"
+      },
+      {
+        "rank": 23,
+        "sales": 605,
+        "seats": 1104,
+        "shows": 5,
+        "theaters": 4,
+        "wow": 124.2,
+        "title": "劇場版 アイドルマスター SideM F@NTASTIC BATTLE FES"
+      },
+      {
+        "rank": 24,
+        "sales": 580,
+        "seats": 10767,
+        "shows": 79,
+        "theaters": 81,
+        "wow": 171.6,
+        "title": "GROTESQQQUE -グロテスク-"
+      },
+      {
+        "rank": 25,
+        "sales": 502,
+        "seats": 9447,
+        "shows": 74,
+        "theaters": 77,
+        "wow": 56.3,
+        "title": "負けへんで"
+      }
     ]
-
-    last_err = None
-    for label, url in candidates:
-        try:
-            print(f"Trying fetch via [{label}]: {url}")
-            req = urllib.request.Request(
-                url,
-                headers={
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-                    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
-                    "Accept-Language": "ja,en-US;q=0.9,en;q=0.8",
-                },
-            )
-            with urllib.request.urlopen(req, timeout=30) as res:
-                raw_bytes = res.read()
-                header_charset = res.headers.get_content_charset()
-            html = decode_html(raw_bytes, header_charset)
-            if "デイリー" in html or "ランキング" in html:
-                print(f"Success via [{label}] (bytes={len(raw_bytes)})")
-                return html
-            print(f"Response via [{label}] did not contain ranking text.")
-        except Exception as e:
-            print(f"Failed via [{label}]: {type(e).__name__}: {e}")
-            last_err = e
-
-    raise RuntimeError(f"All fetch routes failed. Last error: {last_err}")
-
-
-def html_to_clean_lines(html: str) -> list:
-    soup = BeautifulSoup(html, "html.parser")
-    for br in soup.find_all("br"):
-        br.replace_with("\n")
-    for cell in soup.find_all(["td", "th"]):
-        cell.append(" ")
-    for blk in soup.find_all(["tr", "p", "div", "li", "h1", "h2", "h3", "h4"]):
-        blk.append("\n")
-
-    raw_text = soup.get_text("")
-    lines = []
-    for line in raw_text.splitlines():
-        cleaned = re.sub(r"[\s\xa0\u3000]+", " ", line).strip()
-        if cleaned:
-            lines.append(cleaned)
-    return lines
-
-
-def fetch_and_parse():
-    html = fetch_html_with_fallback()
-    lines = html_to_clean_lines(html)
-    print(f"Clean lines extracted: {len(lines)}")
-
-    if os.path.exists(DATA_FILE):
-        with open(DATA_FILE, "r", encoding="utf-8") as f:
-            try:
-                db = json.load(f)
-            except json.JSONDecodeError:
-                db = {}
-    else:
-        db = {}
-
-    header_pattern = re.compile(
-        r"（独立系を含む）デイリー合算ランキング(?:（(\d+時中間集計)）)?：(\d{8})\(([日月火水木金土])\)"
-    )
-    row_pattern = re.compile(
-        r"^\**\s*(\d{1,2})\s+\**([\d,]+)\s+\**([\d,]+)\s+\**([\d,]+)\s+\**([\d,]+)\s+(\*+|\**[\d.]+%)\s+(.+)$"
-    )
-
-    parsed_blocks = {}
-    current_date = None
-
-    for line in lines:
-        m_head = header_pattern.search(line)
-        if m_head:
-            mid_label = m_head.group(1)
-            ymd = m_head.group(2)
-            dow = m_head.group(3)
-            date_key = f"{ymd[:4]}-{ymd[4:6]}-{ymd[6:8]}"
-            source_label = mid_label if mid_label else "確定"
-
-            if date_key not in parsed_blocks or (
-                source_label == "確定" and parsed_blocks[date_key]["source"] != "確定"
-            ):
-                parsed_blocks[date_key] = {
-                    "dow": dow,
-                    "source": source_label,
-                    "rank_map": {},
-                }
-                current_date = date_key
-                print(f"Found heading: {date_key} ({source_label})")
-            else:
-                current_date = None
-            continue
-
-        if current_date:
-            if ("ランキング：" in line or "前日集計：" in line) and "デイリー上映25分前販売数合計ランキング" not in line:
-                current_date = None
-                continue
-
-            m_row = row_pattern.match(line)
-            if m_row:
-                rank = int(m_row.group(1))
-                if 1 <= rank <= 25:
-                    parsed_blocks[current_date]["rank_map"][rank] = {
-                        "rank": rank,
-                        "sales": clean_int(m_row.group(2)),
-                        "seats": clean_int(m_row.group(3)),
-                        "shows": clean_int(m_row.group(4)),
-                        "theaters": clean_int(m_row.group(5)),
-                        "wow": parse_wow(m_row.group(6)),
-                        "title": normalize_title(m_row.group(7)),
-                    }
-
-    updated_dates = []
-    for date_key, blk in parsed_blocks.items():
-        items = [blk["rank_map"][k] for k in sorted(blk["rank_map"].keys())][:25]
-        print(f"Parsed {date_key} ({blk['source']}): {len(items)} items")
-        if not items:
-            continue
-
-        existing = db.get(date_key)
-        if existing:
-            if existing.get("source") == "確定" and blk["source"] != "確定":
-                continue
-            if len(items) < len(existing.get("items", [])) and blk["source"] == existing.get("source"):
-                continue
-
-        db[date_key] = {
-            "dow": blk["dow"],
-            "source": blk["source"],
-            "items": items,
-        }
-        updated_dates.append(f"{date_key}({blk['source']}:{len(items)}件)")
-
-    os.makedirs(os.path.dirname(DATA_FILE), exist_ok=True)
-    with open(DATA_FILE, "w", encoding="utf-8") as f:
-        json.dump(db, f, ensure_ascii=False, indent=2)
-
-    print(f"Updated dates saved: {updated_dates}")
-
-
-if __name__ == "__main__":
-    fetch_and_parse()
+  },
+  "2026-12-09": {
+    "dow": "水",
+    "source": "確定",
+    "items": [
+      {
+        "rank": 1,
+        "sales": 299281,
+        "seats": 705342,
+        "shows": 2692,
+        "theaters": 250,
+        "wow": null,
+        "title": "VIVANT"
+      },
+      {
+        "rank": 2,
+        "sales": 17890,
+        "seats": 144577,
+        "shows": 982,
+        "theaters": 227,
+        "wow": 83.1,
+        "title": "ゴジラ-0.0"
+      },
+      {
+        "rank": 3,
+        "sales": 9899,
+        "seats": 209626,
+        "shows": 1296,
+        "theaters": 228,
+        "wow": null,
+        "title": "ビリーと魔法のはじまり"
+      },
+      {
+        "rank": 4,
+        "sales": 4612,
+        "seats": 116040,
+        "shows": 891,
+        "theaters": 198,
+        "wow": null,
+        "title": "お姉ちゃんの翠くん"
+      },
+      {
+        "rank": 5,
+        "sales": 4215,
+        "seats": 88402,
+        "shows": 703,
+        "theaters": 225,
+        "wow": 63.0,
+        "title": "魔法使いの夜"
+      },
+      {
+        "rank": 6,
+        "sales": 3706,
+        "seats": 37804,
+        "shows": 275,
+        "theaters": 207,
+        "wow": 109.9,
+        "title": "映画ちいかわ 人魚の島のひみつ"
+      },
+      {
+        "rank": 7,
+        "sales": 3497,
+        "seats": 50152,
+        "shows": 420,
+        "theaters": 207,
+        "wow": 51.4,
+        "title": "君の話"
+      },
+      {
+        "rank": 8,
+        "sales": 2803,
+        "seats": 32617,
+        "shows": 266,
+        "theaters": 204,
+        "wow": 65.0,
+        "title": "ママがもうこの世界にいなくても 私の命の日記"
+      },
+      {
+        "rank": 9,
+        "sales": 2751,
+        "seats": 25212,
+        "shows": 209,
+        "theaters": 209,
+        "wow": 77.7,
+        "title": "汝、星のごとく"
+      },
+      {
+        "rank": 10,
+        "sales": 2112,
+        "seats": 26206,
+        "shows": 176,
+        "theaters": 149,
+        "wow": 44.7,
+        "title": "装甲騎兵ボトムズ 灰色の魔女(ヘクセ) 第1作"
+      },
+      {
+        "rank": 11,
+        "sales": 1897,
+        "seats": 19084,
+        "shows": 156,
+        "theaters": 165,
+        "wow": 62.2,
+        "title": "クリスマス・キャロル/3人のゴーストたち"
+      },
+      {
+        "rank": 12,
+        "sales": 1683,
+        "seats": 29631,
+        "shows": 241,
+        "theaters": 182,
+        "wow": 46.1,
+        "title": "ワンダンス"
+      },
+      {
+        "rank": 13,
+        "sales": 1380,
+        "seats": 19453,
+        "shows": 163,
+        "theaters": 54,
+        "wow": null,
+        "title": "バイオレント・ナイト2"
+      },
+      {
+        "rank": 14,
+        "sales": 1107,
+        "seats": 14013,
+        "shows": 121,
+        "theaters": 103,
+        "wow": 38.1,
+        "title": "このごにおよんで愛など ゲストトーク付き上映会"
+      },
+      {
+        "rank": 15,
+        "sales": 940,
+        "seats": 10571,
+        "shows": 72,
+        "theaters": 76,
+        "wow": 111.1,
+        "title": "青春ブタ野郎はディアフレンドの夢を見ない"
+      },
+      {
+        "rank": 16,
+        "sales": 860,
+        "seats": 16926,
+        "shows": 127,
+        "theaters": 128,
+        "wow": 81.5,
+        "title": "ないものねだりの君に光の花束を"
+      },
+      {
+        "rank": 17,
+        "sales": 813,
+        "seats": 6275,
+        "shows": 46,
+        "theaters": 46,
+        "wow": 75.3,
+        "title": "我々は宇宙人"
+      },
+      {
+        "rank": 18,
+        "sales": 764,
+        "seats": 14353,
+        "shows": 103,
+        "theaters": 107,
+        "wow": 62.1,
+        "title": "呪いのスマホ"
+      },
+      {
+        "rank": 19,
+        "sales": 704,
+        "seats": 7070,
+        "shows": 24,
+        "theaters": 25,
+        "wow": 39.0,
+        "title": "ザ・ファーザー・ミスアドベンチャー・オブ・クリフ・ブース"
+      },
+      {
+        "rank": 20,
+        "sales": 584,
+        "seats": 9049,
+        "shows": 82,
+        "theaters": 86,
+        "wow": 59.9,
+        "title": "踊る大捜査線 N.E.W. メトロポリスを駆け抜けろ!"
+      },
+      {
+        "rank": 21,
+        "sales": 583,
+        "seats": 10519,
+        "shows": 78,
+        "theaters": 80,
+        "wow": 146.1,
+        "title": "GROTESQQQUE -グロテスク-"
+      },
+      {
+        "rank": 22,
+        "sales": 569,
+        "seats": 935,
+        "shows": 5,
+        "theaters": 4,
+        "wow": 89.9,
+        "title": "mentor"
+      },
+      {
+        "rank": 23,
+        "sales": 556,
+        "seats": 2495,
+        "shows": 20,
+        "theaters": 21,
+        "wow": 85.8,
+        "title": "三代目J SOUL BROTHERS 15TH ANNIVERSARY"
+      },
+      {
+        "rank": 24,
+        "sales": 552,
+        "seats": 13302,
+        "shows": 110,
+        "theaters": 115,
+        "wow": 71.0,
+        "title": "楽園追放 心のレゾナンス"
+      },
+      {
+        "rank": 25,
+        "sales": 533,
+        "seats": 8589,
+        "shows": 57,
+        "theaters": 59,
+        "wow": 64.9,
+        "title": "アザー・マミー"
+      }
+    ]
+  }
+}
