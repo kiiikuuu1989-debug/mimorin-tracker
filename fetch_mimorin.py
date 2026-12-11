@@ -65,16 +65,16 @@ def fetch_and_parse():
     else:
         db = {}
 
-    # 「（独立系を含む）デイリー合算ランキング：YYYYMMDD(曜)」および中間集計を検出
     header_pattern = re.compile(
         r"（独立系を含む）デイリー合算ランキング(?:（(\d+時中間集計)）)?：(\d{8})\(([日月火水木金土])\)"
     )
-    # 先頭の * が0個〜複数個（*, **, ***）付く数値すべてに対応
     row_pattern = re.compile(
         r"^\**(\d+)\s+\**([\d,]+)\s+\**([\d,]+)\s+\**([\d,]+)\s+\**([\d,]+)\s+(\*+|\**[\d.]+%)\s+(.+)$"
     )
 
     lines = [line.strip() for line in text.splitlines() if line.strip()]
+    print(f"Total non-empty lines fetched: {len(lines)}")
+
     parsed_blocks = {}
     current_date = None
 
@@ -84,22 +84,22 @@ def fetch_and_parse():
             mid_label = m_head.group(1)
             ymd = m_head.group(2)
             dow = m_head.group(3)
-            current_date = f"{ymd[:4]}-{ymd[4:6]}-{ymd[6:8]}"
+            date_key = f"{ymd[:4]}-{ymd[4:6]}-{ymd[6:8]}"
             source_label = mid_label if mid_label else "確定"
 
-            # 同日ブロックが複数ある場合、確定版を優先
-            if current_date not in parsed_blocks or source_label == "確定":
-                parsed_blocks[current_date] = {
+            if date_key not in parsed_blocks or source_label == "確定":
+                parsed_blocks[date_key] = {
                     "dow": dow,
                     "source": source_label,
                     "rank_map": {},
                 }
+                current_date = date_key
             else:
                 current_date = None
             continue
 
         if current_date:
-            if "ランキング：" in line and "デイリー上映25分前販売数合計ランキング" not in line:
+            if ("ランキング：" in line or "前日集計：" in line) and "デイリー上映25分前販売数合計ランキング" not in line:
                 current_date = None
                 continue
 
@@ -120,6 +120,7 @@ def fetch_and_parse():
     updated_dates = []
     for date_key, blk in parsed_blocks.items():
         items = [blk["rank_map"][k] for k in sorted(blk["rank_map"].keys())][:25]
+        print(f"Parsed {date_key} ({blk['source']}): {len(items)} items")
         if not items:
             continue
 
@@ -141,7 +142,7 @@ def fetch_and_parse():
     with open(DATA_FILE, "w", encoding="utf-8") as f:
         json.dump(db, f, ensure_ascii=False, indent=2)
 
-    print(f"Updated dates: {updated_dates}")
+    print(f"Updated dates saved: {updated_dates}")
 
 
 if __name__ == "__main__":
