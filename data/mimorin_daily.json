@@ -1,1199 +1,191 @@
-{
-  "2026-12-05": {
-    "dow": "土",
-    "source": "確定",
-    "items": [
-      {
-        "rank": 1,
-        "sales": 695125,
-        "seats": 754356,
-        "shows": 3092,
-        "theaters": 249,
-        "wow": null,
-        "title": "VIVANT"
-      },
-      {
-        "rank": 2,
-        "sales": 39853,
-        "seats": 187280,
-        "shows": 1204,
-        "theaters": 229,
-        "wow": null,
-        "title": "ビリーと魔法のはじまり"
-      },
-      {
-        "rank": 3,
-        "sales": 32629,
-        "seats": 112784,
-        "shows": 818,
-        "theaters": 228,
-        "wow": 48.6,
-        "title": "ゴジラ-0.0"
-      },
-      {
-        "rank": 4,
-        "sales": 31383,
-        "seats": 52139,
-        "shows": 388,
-        "theaters": 210,
-        "wow": 78.4,
-        "title": "映画ちいかわ 人魚の島のひみつ"
-      },
-      {
-        "rank": 5,
-        "sales": 17613,
-        "seats": 91308,
-        "shows": 710,
-        "theaters": 199,
-        "wow": null,
-        "title": "お姉ちゃんの翠くん"
-      },
-      {
-        "rank": 6,
-        "sales": 13411,
-        "seats": 66551,
-        "shows": 565,
-        "theaters": 223,
-        "wow": 52.8,
-        "title": "魔法使いの夜"
-      },
-      {
-        "rank": 7,
-        "sales": 6320,
-        "seats": 22913,
-        "shows": 198,
-        "theaters": 201,
-        "wow": 43.3,
-        "title": "ママがもうこの世界にいなくても 私の命の日記"
-      },
-      {
-        "rank": 8,
-        "sales": 5407,
-        "seats": 35398,
-        "shows": 316,
-        "theaters": 208,
-        "wow": 29.6,
-        "title": "君の話"
-      },
-      {
-        "rank": 9,
-        "sales": 3841,
-        "seats": 16689,
-        "shows": 130,
-        "theaters": 151,
-        "wow": 28.6,
-        "title": "装甲騎兵ボトムズ 灰色の魔女(ヘクセ) 第1作"
-      },
-      {
-        "rank": 10,
-        "sales": 3565,
-        "seats": 18076,
-        "shows": 160,
-        "theaters": 198,
-        "wow": 45.5,
-        "title": "汝、星のごとく"
-      },
-      {
-        "rank": 11,
-        "sales": 3011,
-        "seats": 19546,
-        "shows": 166,
-        "theaters": 182,
-        "wow": 23.6,
-        "title": "ワンダンス"
-      },
-      {
-        "rank": 12,
-        "sales": 2755,
-        "seats": 28489,
-        "shows": 188,
-        "theaters": 104,
-        "wow": 39.1,
-        "title": "ラブル&クルー IN シアター"
-      },
-      {
-        "rank": 13,
-        "sales": 2260,
-        "seats": 15233,
-        "shows": 135,
-        "theaters": 55,
-        "wow": null,
-        "title": "バイオレント・ナイト2"
-      },
-      {
-        "rank": 14,
-        "sales": 2126,
-        "seats": 16905,
-        "shows": 140,
-        "theaters": 166,
-        "wow": 36.3,
-        "title": "クリスマス・キャロル/3人のゴーストたち"
-      },
-      {
-        "rank": 15,
-        "sales": 1528,
-        "seats": 10127,
-        "shows": 82,
-        "theaters": 100,
-        "wow": 37.7,
-        "title": "呪いのスマホ"
-      },
-      {
-        "rank": 16,
-        "sales": 1333,
-        "seats": 5107,
-        "shows": 43,
-        "theaters": 43,
-        "wow": 69.9,
-        "title": "我々は宇宙人"
-      },
-      {
-        "rank": 17,
-        "sales": 1221,
-        "seats": 9655,
-        "shows": 91,
-        "theaters": 100,
-        "wow": 27.7,
-        "title": "このごにおよんで愛など ゲストトーク付き上映会"
-      },
-      {
-        "rank": 18,
-        "sales": 1099,
-        "seats": 3837,
-        "shows": 35,
-        "theaters": 45,
-        "wow": null,
-        "title": "セブン"
-      },
-      {
-        "rank": 19,
-        "sales": 1076,
-        "seats": 2770,
-        "shows": 23,
-        "theaters": 21,
-        "wow": 17.4,
-        "title": "映画「タコピーの原罪 -ありがとう、また明日-」"
-      },
-      {
-        "rank": 20,
-        "sales": 656,
-        "seats": 4024,
-        "shows": 32,
-        "theaters": 38,
-        "wow": 41.2,
-        "title": "アザー・マミー"
-      },
-      {
-        "rank": 21,
-        "sales": 620,
-        "seats": 4318,
-        "shows": 31,
-        "theaters": 38,
-        "wow": 38.1,
-        "title": "SEVENTEEN WORLD TOUR ’NEW"
-      },
-      {
-        "rank": 22,
-        "sales": 595,
-        "seats": 3076,
-        "shows": 30,
-        "theaters": 54,
-        "wow": 24.1,
-        "title": "楽園追放 心のレゾナンス"
-      },
-      {
-        "rank": 23,
-        "sales": 582,
-        "seats": 1347,
-        "shows": 4,
-        "theaters": 6,
-        "wow": 10.0,
-        "title": "ザ・ファーザー・ミスアドベンチャー・オブ・クリフ・ブース"
-      },
-      {
-        "rank": 24,
-        "sales": 548,
-        "seats": 4274,
-        "shows": 41,
-        "theaters": 58,
-        "wow": 13.0,
-        "title": "ハウスメイド"
-      },
-      {
-        "rank": 25,
-        "sales": 543,
-        "seats": 5537,
-        "shows": 56,
-        "theaters": 73,
-        "wow": 28.2,
-        "title": "踊る大捜査線 N.E.W. メトロポリスを駆け抜けろ!"
-      }
+import json
+import os
+import re
+import unicodedata
+import urllib.parse
+import urllib.request
+from bs4 import BeautifulSoup
+
+TARGET_URL = "https://mimorin2014.com/?pc"
+DATA_FILE = "data/mimorin_daily.json"
+
+
+def normalize_title(title: str) -> str:
+    t = unicodedata.normalize("NFKC", title).strip()
+    return re.sub(r"\s+", " ", t)
+
+
+def clean_int(val: str) -> int:
+    digits = re.sub(r"[^\d]", "", val)
+    return int(digits) if digits else 0
+
+
+def parse_wow(val: str):
+    cleaned = re.sub(r"[^\d.]", "", val)
+    if re.match(r"^\d+(\.\d+)?$", cleaned):
+        return float(cleaned)
+    return None
+
+
+def decode_html(raw_bytes: bytes, header_charset) -> str:
+    for enc in [header_charset, "utf-8", "euc_jp", "cp932"]:
+        if not enc:
+            continue
+        try:
+            text = raw_bytes.decode(enc)
+            if "興行収入" in text or "ランキング" in text:
+                return text
+        except Exception:
+            continue
+    return raw_bytes.decode("utf-8", errors="ignore")
+
+
+def fetch_html_with_fallback() -> str:
+    encoded = urllib.parse.quote(TARGET_URL, safe="")
+    candidates = [
+        ("direct", TARGET_URL),
+        ("allorigins", f"https://api.allorigins.win/raw?url={encoded}"),
+        ("codetabs", f"https://api.codetabs.com/v1/proxy?quest={encoded}"),
     ]
-  },
-  "2026-12-04": {
-    "dow": "金",
-    "source": "確定",
-    "items": [
-      {
-        "rank": 1,
-        "sales": 656770,
-        "seats": 778604,
-        "shows": 3211,
-        "theaters": 250,
-        "wow": null,
-        "title": "VIVANT"
-      },
-      {
-        "rank": 2,
-        "sales": 15594,
-        "seats": 179671,
-        "shows": 1150,
-        "theaters": 229,
-        "wow": null,
-        "title": "ビリーと魔法のはじまり"
-      },
-      {
-        "rank": 3,
-        "sales": 13767,
-        "seats": 117708,
-        "shows": 841,
-        "theaters": 227,
-        "wow": null,
-        "title": "ゴジラ-0.0"
-      },
-      {
-        "rank": 4,
-        "sales": 12418,
-        "seats": 92210,
-        "shows": 731,
-        "theaters": 199,
-        "wow": null,
-        "title": "お姉ちゃんの翠くん"
-      }
-    ]
-  },
-  "2026-12-06": {
-    "dow": "日",
-    "source": "確定",
-    "items": [
-      {
-        "rank": 1,
-        "sales": 667517,
-        "seats": 737127,
-        "shows": 3011,
-        "theaters": 248,
-        "wow": null,
-        "title": "VIVANT"
-      },
-      {
-        "rank": 2,
-        "sales": 55826,
-        "seats": 196952,
-        "shows": 1275,
-        "theaters": 229,
-        "wow": null,
-        "title": "ビリーと魔法のはじまり"
-      },
-      {
-        "rank": 3,
-        "sales": 42848,
-        "seats": 120034,
-        "shows": 863,
-        "theaters": 228,
-        "wow": 61.8,
-        "title": "ゴジラ-0.0"
-      },
-      {
-        "rank": 4,
-        "sales": 17846,
-        "seats": 53422,
-        "shows": 394,
-        "theaters": 209,
-        "wow": 89.9,
-        "title": "映画ちいかわ 人魚の島のひみつ"
-      },
-      {
-        "rank": 5,
-        "sales": 12149,
-        "seats": 95985,
-        "shows": 777,
-        "theaters": 199,
-        "wow": null,
-        "title": "お姉ちゃんの翠くん"
-      },
-      {
-        "rank": 6,
-        "sales": 9601,
-        "seats": 72478,
-        "shows": 609,
-        "theaters": 223,
-        "wow": 48.9,
-        "title": "魔法使いの夜"
-      },
-      {
-        "rank": 7,
-        "sales": 9585,
-        "seats": 25743,
-        "shows": 215,
-        "theaters": 203,
-        "wow": 51.1,
-        "title": "ママがもうこの世界にいなくても 私の命の日記"
-      },
-      {
-        "rank": 8,
-        "sales": 6541,
-        "seats": 40938,
-        "shows": 351,
-        "theaters": 207,
-        "wow": 33.0,
-        "title": "君の話"
-      },
-      {
-        "rank": 9,
-        "sales": 5706,
-        "seats": 28900,
-        "shows": 189,
-        "theaters": 104,
-        "wow": 71.4,
-        "title": "ラブル&クルー IN シアター"
-      },
-      {
-        "rank": 10,
-        "sales": 4025,
-        "seats": 19191,
-        "shows": 165,
-        "theaters": 198,
-        "wow": 48.4,
-        "title": "汝、星のごとく"
-      },
-      {
-        "rank": 11,
-        "sales": 3588,
-        "seats": 22627,
-        "shows": 196,
-        "theaters": 182,
-        "wow": 34.4,
-        "title": "ワンダンス"
-      },
-      {
-        "rank": 12,
-        "sales": 3434,
-        "seats": 21258,
-        "shows": 155,
-        "theaters": 151,
-        "wow": 32.6,
-        "title": "装甲騎兵ボトムズ 灰色の魔女(ヘクセ) 第1作"
-      },
-      {
-        "rank": 13,
-        "sales": 2546,
-        "seats": 18228,
-        "shows": 146,
-        "theaters": 165,
-        "wow": 43.8,
-        "title": "クリスマス・キャロル/3人のゴーストたち"
-      },
-      {
-        "rank": 14,
-        "sales": 2373,
-        "seats": 11906,
-        "shows": 93,
-        "theaters": 99,
-        "wow": 48.3,
-        "title": "呪いのスマホ"
-      },
-      {
-        "rank": 15,
-        "sales": 2066,
-        "seats": 3436,
-        "shows": 31,
-        "theaters": 31,
-        "wow": null,
-        "title": "いれいす Summer Tour 2026 Irregular Vacation"
-      },
-      {
-        "rank": 16,
-        "sales": 1941,
-        "seats": 17708,
-        "shows": 148,
-        "theaters": 55,
-        "wow": null,
-        "title": "バイオレント・ナイト2"
-      },
-      {
-        "rank": 17,
-        "sales": 1515,
-        "seats": 4952,
-        "shows": 43,
-        "theaters": 43,
-        "wow": 71.0,
-        "title": "我々は宇宙人"
-      },
-      {
-        "rank": 18,
-        "sales": 1204,
-        "seats": 3498,
-        "shows": 27,
-        "theaters": 22,
-        "wow": 26.5,
-        "title": "映画「タコピーの原罪 -ありがとう、また明日-」"
-      },
-      {
-        "rank": 19,
-        "sales": 1158,
-        "seats": 10347,
-        "shows": 90,
-        "theaters": 102,
-        "wow": 27.9,
-        "title": "このごにおよんで愛など ゲストトーク付き上映会"
-      },
-      {
-        "rank": 20,
-        "sales": 918,
-        "seats": 4634,
-        "shows": 41,
-        "theaters": 45,
-        "wow": null,
-        "title": "セブン"
-      },
-      {
-        "rank": 21,
-        "sales": 685,
-        "seats": 2175,
-        "shows": 17,
-        "theaters": 21,
-        "wow": 31.9,
-        "title": "三代目J SOUL BROTHERS 15TH ANNIVERSARY"
-      },
-      {
-        "rank": 22,
-        "sales": 620,
-        "seats": 5759,
-        "shows": 54,
-        "theaters": 73,
-        "wow": 30.7,
-        "title": "踊る大捜査線 N.E.W. メトロポリスを駆け抜けろ!"
-      },
-      {
-        "rank": 23,
-        "sales": 581,
-        "seats": 4244,
-        "shows": 33,
-        "theaters": 39,
-        "wow": 34.7,
-        "title": "アザー・マミー"
-      },
-      {
-        "rank": 24,
-        "sales": 533,
-        "seats": 4917,
-        "shows": 35,
-        "theaters": 38,
-        "wow": 35.0,
-        "title": "SEVENTEEN WORLD TOUR ’NEW"
-      },
-      {
-        "rank": 25,
-        "sales": 531,
-        "seats": 5461,
-        "shows": 48,
-        "theaters": 58,
-        "wow": 14.4,
-        "title": "ハウスメイド"
-      }
-    ]
-  },
-  "2026-12-07": {
-    "dow": "月",
-    "source": "確定",
-    "items": [
-      {
-        "rank": 1,
-        "sales": 372550,
-        "seats": 714244,
-        "shows": 2707,
-        "theaters": 251,
-        "wow": null,
-        "title": "VIVANT"
-      },
-      {
-        "rank": 2,
-        "sales": 16788,
-        "seats": 145741,
-        "shows": 987,
-        "theaters": 228,
-        "wow": 61.1,
-        "title": "ゴジラ-0.0"
-      },
-      {
-        "rank": 3,
-        "sales": 13322,
-        "seats": 211970,
-        "shows": 1309,
-        "theaters": 229,
-        "wow": null,
-        "title": "ビリーと魔法のはじまり"
-      },
-      {
-        "rank": 4,
-        "sales": 4833,
-        "seats": 117754,
-        "shows": 900,
-        "theaters": 199,
-        "wow": null,
-        "title": "お姉ちゃんの翠くん"
-      },
-      {
-        "rank": 5,
-        "sales": 4820,
-        "seats": 38104,
-        "shows": 275,
-        "theaters": 208,
-        "wow": 92.9,
-        "title": "映画ちいかわ 人魚の島のひみつ"
-      },
-      {
-        "rank": 6,
-        "sales": 4359,
-        "seats": 88592,
-        "shows": 703,
-        "theaters": 223,
-        "wow": 51.7,
-        "title": "魔法使いの夜"
-      },
-      {
-        "rank": 7,
-        "sales": 3479,
-        "seats": 50107,
-        "shows": 420,
-        "theaters": 207,
-        "wow": 38.2,
-        "title": "君の話"
-      },
-      {
-        "rank": 8,
-        "sales": 3017,
-        "seats": 32839,
-        "shows": 266,
-        "theaters": 206,
-        "wow": 54.3,
-        "title": "ママがもうこの世界にいなくても 私の命の日記"
-      },
-      {
-        "rank": 9,
-        "sales": 2382,
-        "seats": 25306,
-        "shows": 209,
-        "theaters": 210,
-        "wow": 62.6,
-        "title": "汝、星のごとく"
-      },
-      {
-        "rank": 10,
-        "sales": 1930,
-        "seats": 26512,
-        "shows": 175,
-        "theaters": 151,
-        "wow": 37.5,
-        "title": "装甲騎兵ボトムズ 灰色の魔女(ヘクセ) 第1作"
-      },
-      {
-        "rank": 11,
-        "sales": 1698,
-        "seats": 10611,
-        "shows": 75,
-        "theaters": 77,
-        "wow": 164.5,
-        "title": "青春ブタ野郎はディアフレンドの夢を見ない"
-      },
-      {
-        "rank": 12,
-        "sales": 1652,
-        "seats": 29331,
-        "shows": 242,
-        "theaters": 182,
-        "wow": 40.0,
-        "title": "ワンダンス"
-      },
-      {
-        "rank": 13,
-        "sales": 1645,
-        "seats": 19700,
-        "shows": 160,
-        "theaters": 166,
-        "wow": 50.4,
-        "title": "クリスマス・キャロル/3人のゴーストたち"
-      },
-      {
-        "rank": 14,
-        "sales": 1343,
-        "seats": 19723,
-        "shows": 166,
-        "theaters": 55,
-        "wow": null,
-        "title": "バイオレント・ナイト2"
-      },
-      {
-        "rank": 15,
-        "sales": 854,
-        "seats": 14323,
-        "shows": 103,
-        "theaters": 106,
-        "wow": 54.8,
-        "title": "呪いのスマホ"
-      },
-      {
-        "rank": 16,
-        "sales": 854,
-        "seats": 14004,
-        "shows": 120,
-        "theaters": 104,
-        "wow": 27.4,
-        "title": "このごにおよんで愛など ゲストトーク付き上映会"
-      },
-      {
-        "rank": 17,
-        "sales": 732,
-        "seats": 7067,
-        "shows": 24,
-        "theaters": 25,
-        "wow": 31.3,
-        "title": "ザ・ファーザー・ミスアドベンチャー・オブ・クリフ・ブース"
-      },
-      {
-        "rank": 18,
-        "sales": 685,
-        "seats": 29515,
-        "shows": 139,
-        "theaters": 104,
-        "wow": 78.9,
-        "title": "ラブル&クルー IN シアター"
-      },
-      {
-        "rank": 19,
-        "sales": 674,
-        "seats": 16641,
-        "shows": 127,
-        "theaters": 127,
-        "wow": 71.5,
-        "title": "ないものねだりの君に光の花束を"
-      },
-      {
-        "rank": 20,
-        "sales": 614,
-        "seats": 6166,
-        "shows": 46,
-        "theaters": 46,
-        "wow": 67.1,
-        "title": "我々は宇宙人"
-      },
-      {
-        "rank": 21,
-        "sales": 547,
-        "seats": 13351,
-        "shows": 111,
-        "theaters": 115,
-        "wow": 65.1,
-        "title": "楽園追放 心のレゾナンス"
-      },
-      {
-        "rank": 22,
-        "sales": 518,
-        "seats": 5998,
-        "shows": 50,
-        "theaters": 45,
-        "wow": null,
-        "title": "セブン"
-      },
-      {
-        "rank": 23,
-        "sales": 502,
-        "seats": 849,
-        "shows": 6,
-        "theaters": 6,
-        "wow": null,
-        "title": "Yuzuru Hanyu ’REALIVE” an ICE STORY project"
-      },
-      {
-        "rank": 24,
-        "sales": 468,
-        "seats": 8302,
-        "shows": 70,
-        "theaters": 58,
-        "wow": 21.3,
-        "title": "ハウスメイド"
-      },
-      {
-        "rank": 25,
-        "sales": 453,
-        "seats": 10751,
-        "shows": 79,
-        "theaters": 81,
-        "wow": 113.2,
-        "title": "GROTESQQQUE -グロテスク-"
-      }
-    ]
-  },
-  "2026-12-09": {
-    "dow": "水",
-    "source": "確定",
-    "items": [
-      {
-        "rank": 1,
-        "sales": 299281,
-        "seats": 705342,
-        "shows": 2692,
-        "theaters": 250,
-        "wow": null,
-        "title": "VIVANT"
-      },
-      {
-        "rank": 2,
-        "sales": 17890,
-        "seats": 144577,
-        "shows": 982,
-        "theaters": 227,
-        "wow": 83.1,
-        "title": "ゴジラ-0.0"
-      },
-      {
-        "rank": 3,
-        "sales": 9899,
-        "seats": 209626,
-        "shows": 1296,
-        "theaters": 228,
-        "wow": null,
-        "title": "ビリーと魔法のはじまり"
-      },
-      {
-        "rank": 4,
-        "sales": 4612,
-        "seats": 116040,
-        "shows": 891,
-        "theaters": 198,
-        "wow": null,
-        "title": "お姉ちゃんの翠くん"
-      },
-      {
-        "rank": 5,
-        "sales": 4215,
-        "seats": 88402,
-        "shows": 703,
-        "theaters": 225,
-        "wow": 63.0,
-        "title": "魔法使いの夜"
-      },
-      {
-        "rank": 6,
-        "sales": 3706,
-        "seats": 37804,
-        "shows": 275,
-        "theaters": 207,
-        "wow": 109.9,
-        "title": "映画ちいかわ 人魚の島のひみつ"
-      },
-      {
-        "rank": 7,
-        "sales": 3497,
-        "seats": 50152,
-        "shows": 420,
-        "theaters": 207,
-        "wow": 51.4,
-        "title": "君の話"
-      },
-      {
-        "rank": 8,
-        "sales": 2803,
-        "seats": 32617,
-        "shows": 266,
-        "theaters": 204,
-        "wow": 65.0,
-        "title": "ママがもうこの世界にいなくても 私の命の日記"
-      },
-      {
-        "rank": 9,
-        "sales": 2751,
-        "seats": 25212,
-        "shows": 209,
-        "theaters": 209,
-        "wow": 77.7,
-        "title": "汝、星のごとく"
-      },
-      {
-        "rank": 10,
-        "sales": 2112,
-        "seats": 26206,
-        "shows": 176,
-        "theaters": 149,
-        "wow": 44.7,
-        "title": "装甲騎兵ボトムズ 灰色の魔女(ヘクセ) 第1作"
-      },
-      {
-        "rank": 11,
-        "sales": 1897,
-        "seats": 19084,
-        "shows": 156,
-        "theaters": 165,
-        "wow": 62.2,
-        "title": "クリスマス・キャロル/3人のゴーストたち"
-      },
-      {
-        "rank": 12,
-        "sales": 1683,
-        "seats": 29631,
-        "shows": 241,
-        "theaters": 182,
-        "wow": 46.1,
-        "title": "ワンダンス"
-      },
-      {
-        "rank": 13,
-        "sales": 1380,
-        "seats": 19453,
-        "shows": 163,
-        "theaters": 54,
-        "wow": null,
-        "title": "バイオレント・ナイト2"
-      },
-      {
-        "rank": 14,
-        "sales": 1107,
-        "seats": 14013,
-        "shows": 121,
-        "theaters": 103,
-        "wow": 38.1,
-        "title": "このごにおよんで愛など ゲストトーク付き上映会"
-      },
-      {
-        "rank": 15,
-        "sales": 940,
-        "seats": 10571,
-        "shows": 72,
-        "theaters": 76,
-        "wow": 111.1,
-        "title": "青春ブタ野郎はディアフレンドの夢を見ない"
-      },
-      {
-        "rank": 16,
-        "sales": 860,
-        "seats": 16926,
-        "shows": 127,
-        "theaters": 128,
-        "wow": 81.5,
-        "title": "ないものねだりの君に光の花束を"
-      },
-      {
-        "rank": 17,
-        "sales": 813,
-        "seats": 6275,
-        "shows": 46,
-        "theaters": 46,
-        "wow": 75.3,
-        "title": "我々は宇宙人"
-      },
-      {
-        "rank": 18,
-        "sales": 764,
-        "seats": 14353,
-        "shows": 103,
-        "theaters": 107,
-        "wow": 62.1,
-        "title": "呪いのスマホ"
-      },
-      {
-        "rank": 19,
-        "sales": 704,
-        "seats": 7070,
-        "shows": 24,
-        "theaters": 25,
-        "wow": 39.0,
-        "title": "ザ・ファーザー・ミスアドベンチャー・オブ・クリフ・ブース"
-      },
-      {
-        "rank": 20,
-        "sales": 584,
-        "seats": 9049,
-        "shows": 82,
-        "theaters": 86,
-        "wow": 59.9,
-        "title": "踊る大捜査線 N.E.W. メトロポリスを駆け抜けろ!"
-      },
-      {
-        "rank": 21,
-        "sales": 583,
-        "seats": 10519,
-        "shows": 78,
-        "theaters": 80,
-        "wow": 146.1,
-        "title": "GROTESQQQUE -グロテスク-"
-      },
-      {
-        "rank": 22,
-        "sales": 569,
-        "seats": 935,
-        "shows": 5,
-        "theaters": 4,
-        "wow": 89.9,
-        "title": "mentor"
-      },
-      {
-        "rank": 23,
-        "sales": 556,
-        "seats": 2495,
-        "shows": 20,
-        "theaters": 21,
-        "wow": 85.8,
-        "title": "三代目J SOUL BROTHERS 15TH ANNIVERSARY"
-      },
-      {
-        "rank": 24,
-        "sales": 552,
-        "seats": 13302,
-        "shows": 110,
-        "theaters": 115,
-        "wow": 71.0,
-        "title": "楽園追放 心のレゾナンス"
-      },
-      {
-        "rank": 25,
-        "sales": 533,
-        "seats": 8589,
-        "shows": 57,
-        "theaters": 59,
-        "wow": 64.9,
-        "title": "アザー・マミー"
-      }
-    ]
-  },
-  "2026-12-08": {
-    "dow": "火",
-    "source": "確定",
-    "items": [
-      {
-        "rank": 1,
-        "sales": 269492,
-        "seats": 706509,
-        "shows": 2702,
-        "theaters": 250,
-        "wow": null,
-        "title": "VIVANT"
-      },
-      {
-        "rank": 2,
-        "sales": 14111,
-        "seats": 146475,
-        "shows": 992,
-        "theaters": 227,
-        "wow": 38.5,
-        "title": "ゴジラ-0.0"
-      },
-      {
-        "rank": 3,
-        "sales": 7931,
-        "seats": 211292,
-        "shows": 1311,
-        "theaters": 228,
-        "wow": null,
-        "title": "ビリーと魔法のはじまり"
-      },
-      {
-        "rank": 4,
-        "sales": 3788,
-        "seats": 117883,
-        "shows": 902,
-        "theaters": 198,
-        "wow": null,
-        "title": "お姉ちゃんの翠くん"
-      },
-      {
-        "rank": 5,
-        "sales": 3473,
-        "seats": 89531,
-        "shows": 708,
-        "theaters": 222,
-        "wow": 29.3,
-        "title": "魔法使いの夜"
-      },
-      {
-        "rank": 6,
-        "sales": 2805,
-        "seats": 50867,
-        "shows": 426,
-        "theaters": 207,
-        "wow": 23.8,
-        "title": "君の話"
-      },
-      {
-        "rank": 7,
-        "sales": 2764,
-        "seats": 38212,
-        "shows": 277,
-        "theaters": 207,
-        "wow": 43.1,
-        "title": "映画ちいかわ 人魚の島のひみつ"
-      },
-      {
-        "rank": 8,
-        "sales": 2343,
-        "seats": 33730,
-        "shows": 271,
-        "theaters": 205,
-        "wow": 36.3,
-        "title": "ママがもうこの世界にいなくても 私の命の日記"
-      },
-      {
-        "rank": 9,
-        "sales": 2119,
-        "seats": 25267,
-        "shows": 210,
-        "theaters": 209,
-        "wow": 35.5,
-        "title": "汝、星のごとく"
-      },
-      {
-        "rank": 10,
-        "sales": 1781,
-        "seats": 26151,
-        "shows": 176,
-        "theaters": 150,
-        "wow": 19.4,
-        "title": "装甲騎兵ボトムズ 灰色の魔女(ヘクセ) 第1作"
-      },
-      {
-        "rank": 11,
-        "sales": 1452,
-        "seats": 19206,
-        "shows": 158,
-        "theaters": 165,
-        "wow": 23.8,
-        "title": "クリスマス・キャロル/3人のゴーストたち"
-      },
-      {
-        "rank": 12,
-        "sales": 1348,
-        "seats": 29704,
-        "shows": 242,
-        "theaters": 182,
-        "wow": 22.5,
-        "title": "ワンダンス"
-      },
-      {
-        "rank": 13,
-        "sales": 1248,
-        "seats": 19686,
-        "shows": 165,
-        "theaters": 54,
-        "wow": null,
-        "title": "バイオレント・ナイト2"
-      },
-      {
-        "rank": 14,
-        "sales": 1019,
-        "seats": 10907,
-        "shows": 75,
-        "theaters": 76,
-        "wow": 74.8,
-        "title": "青春ブタ野郎はディアフレンドの夢を見ない"
-      },
-      {
-        "rank": 15,
-        "sales": 822,
-        "seats": 14550,
-        "shows": 124,
-        "theaters": 104,
-        "wow": 14.5,
-        "title": "このごにおよんで愛など ゲストトーク付き上映会"
-      },
-      {
-        "rank": 16,
-        "sales": 647,
-        "seats": 14255,
-        "shows": 103,
-        "theaters": 106,
-        "wow": 44.6,
-        "title": "呪いのスマホ"
-      },
-      {
-        "rank": 17,
-        "sales": 643,
-        "seats": 16961,
-        "shows": 128,
-        "theaters": 129,
-        "wow": 41.0,
-        "title": "ないものねだりの君に光の花束を"
-      },
-      {
-        "rank": 18,
-        "sales": 637,
-        "seats": 7067,
-        "shows": 24,
-        "theaters": 25,
-        "wow": 19.9,
-        "title": "ザ・ファーザー・ミスアドベンチャー・オブ・クリフ・ブース"
-      },
-      {
-        "rank": 19,
-        "sales": 623,
-        "seats": 5934,
-        "shows": 46,
-        "theaters": 46,
-        "wow": 32.6,
-        "title": "我々は宇宙人"
-      },
-      {
-        "rank": 20,
-        "sales": 496,
-        "seats": 935,
-        "shows": 5,
-        "theaters": 4,
-        "wow": 47.6,
-        "title": "mentor"
-      },
-      {
-        "rank": 21,
-        "sales": 475,
-        "seats": 6077,
-        "shows": 51,
-        "theaters": 45,
-        "wow": null,
-        "title": "セブン"
-      },
-      {
-        "rank": 22,
-        "sales": 468,
-        "seats": 8952,
-        "shows": 58,
-        "theaters": 59,
-        "wow": 36.1,
-        "title": "アザー・マミー"
-      },
-      {
-        "rank": 23,
-        "sales": 464,
-        "seats": 11071,
-        "shows": 82,
-        "theaters": 83,
-        "wow": 71.2,
-        "title": "GROTESQQQUE -グロテスク-"
-      },
-      {
-        "rank": 24,
-        "sales": 462,
-        "seats": 13282,
-        "shows": 109,
-        "theaters": 114,
-        "wow": 32.5,
-        "title": "楽園追放 心のレゾナンス"
-      },
-      {
-        "rank": 25,
-        "sales": 410,
-        "seats": 8368,
-        "shows": 70,
-        "theaters": 58,
-        "wow": 12.4,
-        "title": "ハウスメイド"
-      }
-    ]
-  }
-}
+
+    last_err = None
+    for label, url in candidates:
+        try:
+            print(f"Trying fetch via [{label}]: {url}")
+            req = urllib.request.Request(
+                url,
+                headers={
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+                    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+                    "Accept-Language": "ja,en-US;q=0.9,en;q=0.8",
+                },
+            )
+            with urllib.request.urlopen(req, timeout=30) as res:
+                raw_bytes = res.read()
+                header_charset = res.headers.get_content_charset()
+            html = decode_html(raw_bytes, header_charset)
+            if "デイリー" in html or "ランキング" in html:
+                print(f"Success via [{label}] (bytes={len(raw_bytes)})")
+                return html
+            print(f"Response via [{label}] did not contain ranking text.")
+        except Exception as e:
+            print(f"Failed via [{label}]: {type(e).__name__}: {e}")
+            last_err = e
+
+    raise RuntimeError(f"All fetch routes failed. Last error: {last_err}")
+
+
+def html_to_clean_lines(html: str) -> list:
+    soup = BeautifulSoup(html, "html.parser")
+    for br in soup.find_all("br"):
+        br.replace_with("\n")
+    for cell in soup.find_all(["td", "th"]):
+        cell.append(" ")
+    for blk in soup.find_all(["tr", "p", "div", "li", "h1", "h2", "h3", "h4"]):
+        blk.append("\n")
+
+    raw_text = soup.get_text("")
+    lines = []
+    for line in raw_text.splitlines():
+        cleaned = re.sub(r"[\s\xa0\u3000]+", " ", line).strip()
+        if cleaned:
+            lines.append(cleaned)
+    return lines
+
+
+def fetch_and_parse():
+    html = fetch_html_with_fallback()
+    lines = html_to_clean_lines(html)
+    print(f"Clean lines extracted: {len(lines)}")
+
+    if os.path.exists(DATA_FILE):
+        with open(DATA_FILE, "r", encoding="utf-8") as f:
+            try:
+                db = json.load(f)
+            except json.JSONDecodeError:
+                db = {}
+    else:
+        db = {}
+
+    header_pattern = re.compile(
+        r"（独立系を含む）デイリー合算ランキング(?:（(\d+時中間集計)）)?：(\d{8})\(([日月火水木金土])\)"
+    )
+    row_pattern = re.compile(
+        r"^\**\s*(\d{1,2})\s+\**([\d,]+)\s+\**([\d,]+)\s+\**([\d,]+)\s+\**([\d,]+)\s+(\*+|\**[\d.]+%)\s+(.+)$"
+    )
+
+    parsed_blocks = {}
+    current_date = None
+
+    for line in lines:
+        m_head = header_pattern.search(line)
+        if m_head:
+            mid_label = m_head.group(1)
+            ymd = m_head.group(2)
+            dow = m_head.group(3)
+            date_key = f"{ymd[:4]}-{ymd[4:6]}-{ymd[6:8]}"
+            source_label = mid_label if mid_label else "確定"
+
+            if date_key not in parsed_blocks or (
+                source_label == "確定" and parsed_blocks[date_key]["source"] != "確定"
+            ):
+                parsed_blocks[date_key] = {
+                    "dow": dow,
+                    "source": source_label,
+                    "rank_map": {},
+                }
+                current_date = date_key
+                print(f"Found heading: {date_key} ({source_label})")
+            else:
+                current_date = None
+            continue
+
+        if current_date:
+            if ("ランキング：" in line or "前日集計：" in line) and "デイリー上映25分前販売数合計ランキング" not in line:
+                current_date = None
+                continue
+
+            m_row = row_pattern.match(line)
+            if m_row:
+                rank = int(m_row.group(1))
+                if 1 <= rank <= 25:
+                    parsed_blocks[current_date]["rank_map"][rank] = {
+                        "rank": rank,
+                        "sales": clean_int(m_row.group(2)),
+                        "seats": clean_int(m_row.group(3)),
+                        "shows": clean_int(m_row.group(4)),
+                        "theaters": clean_int(m_row.group(5)),
+                        "wow": parse_wow(m_row.group(6)),
+                        "title": normalize_title(m_row.group(7)),
+                    }
+
+    updated_dates = []
+    for date_key, blk in parsed_blocks.items():
+        items = [blk["rank_map"][k] for k in sorted(blk["rank_map"].keys())][:25]
+        print(f"Parsed {date_key} ({blk['source']}): {len(items)} items")
+        if not items:
+            continue
+
+        existing = db.get(date_key)
+        if existing:
+            if existing.get("source") == "確定" and blk["source"] != "確定":
+                continue
+            if len(items) < len(existing.get("items", [])) and blk["source"] == existing.get("source"):
+                continue
+
+        db[date_key] = {
+            "dow": blk["dow"],
+            "source": blk["source"],
+            "items": items,
+        }
+        updated_dates.append(f"{date_key}({blk['source']}:{len(items)}件)")
+
+    os.makedirs(os.path.dirname(DATA_FILE), exist_ok=True)
+    with open(DATA_FILE, "w", encoding="utf-8") as f:
+        json.dump(db, f, ensure_ascii=False, indent=2)
+
+    print(f"Updated dates saved: {updated_dates}")
+
+
+if __name__ == "__main__":
+    fetch_and_parse()
