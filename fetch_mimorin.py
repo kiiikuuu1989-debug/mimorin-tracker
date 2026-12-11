@@ -39,6 +39,26 @@ def decode_html(raw_bytes: bytes, header_charset: str | None) -> str:
     return raw_bytes.decode("utf-8", errors="ignore")
 
 
+def html_to_clean_lines(html: str) -> list[str]:
+    soup = BeautifulSoup(html, "html.parser")
+    for br in soup.find_all("br"):
+        br.replace_with("\n")
+    for cell in soup.find_all(["td", "th"]):
+        cell.append(" ")
+    for blk in soup.find_all(["tr", "p", "div", "li", "h1", "h2", "h3", "h4"]):
+        blk.append("\n")
+
+    # インラインタグ（span/font/b/a）の境界では改行を入れない
+    raw_text = soup.get_text("")
+    lines = []
+    for line in raw_text.splitlines():
+        # &nbsp;(\xa0) や全角スペースを半角スペース1つに正規化
+        cleaned = re.sub(r"[\s\xa0\u3000]+", " ", line).strip()
+        if cleaned:
+            lines.append(cleaned)
+    return lines
+
+
 def fetch_and_parse():
     req = urllib.request.Request(
         URL,
@@ -53,7 +73,8 @@ def fetch_and_parse():
         header_charset = res.headers.get_content_charset()
 
     html = decode_html(raw_bytes, header_charset)
-    soup = BeautifulSoup(html, "html.parser")
+    lines = html_to_clean_lines(html)
+    print(f"Clean lines extracted: {len(lines)}")
 
     if os.path.exists(DATA_FILE):
         with open(DATA_FILE, "r", encoding="utf-8") as f:
@@ -64,68 +85,57 @@ def fetch_and_parse():
     else:
         db = {}
 
-    final_re = re.compile(r"（独立系を含む）デイリー合算ランキング：(\d{8})\(([日月火水木金土])\)")
-    mid_re = re.compile(r"（独立系を含む）デイリー合算ランキング（(\d+時中間集計)）：(\d{8})\(([日月火水木金土])\)")
-    section_re = re.compile(r"(デイリー合算ランキング|週間合算ランキング|前日集計)")
-
-    tables = soup.find_all("table")
-    print(f"Total tables found: {len(tables)}")
+    header_pattern = re.compile(
+        r"（独立系を含む）デイリー合算ランキング(?:（(\d+時中間集計)）)?：(\d{8})\(([日月火水木金土])\)"
+    )
+    row_pattern = re.compile(
+        r"^\**\s*(\d{1,2})\s+\**([\d,]+)\s+\**([\d,]+)\s+\**([\d,]+)\s+\**([\d,]+)\s+(\*+|\**[\d.]+%)\s+(.+)$"
+    )
 
     parsed_blocks = {}
+    current_date = None
 
-    for tbl in tables:
-        prev_strings = tbl.find_all_previous(string=section_re)
-        if not prev_strings:
+    for line in lines:
+        m_head = header_pattern.search(line)
+        if m_head:
+            mid_label = m_head.group(1)
+            ymd = m_head.group(2)
+            dow = m_head.group(3)
+            date_key = f"{ymd[:4]}-{ymd[4:6]}-{ymd[6:8]}"
+            source_label = mid_label if mid_label else "確定"
+
+            if date_key not in parsed_blocks or (
+                source_label == "確定" and parsed_blocks[date_key]["source"] != "確定"
+            ):
+                parsed_blocks[date_key] = {
+                    "dow": dow,
+                    "source": source_label,
+                    "rank_map": {},
+                }
+                current_date = date_key
+                print(f"Found heading: {date_key} ({source_label})")
+            else:
+                current_date = None
             continue
 
-        parent_txt = prev_strings[0].parent.get_text(" ", strip=True) if prev_strings[0].parent else ""
-        nearest_heading = parent_txt if 0 < len(parent_txt) < 150 else prev_strings[0].strip()
-
-        m_final = final_re.search(nearest_heading)
-        m_mid = mid_re.search(nearest_heading)
-
-        if m_final:
-            ymd, dow = m_final.group(1), m_final.group(2)
-            source_label = "確定"
-        elif m_mid:
-            ymd, dow = m_mid.group(2), m_mid.group(3)
-            source_label = m_mid.group(1)
-        else:
-            continue
-
-        date_key = f"{ymd[:4]}-{ymd[4:6]}-{ymd[6:8]}"
-
-        if date_key not in parsed_blocks or (source_label == "確定" and parsed_blocks[date_key]["source"] != "確定"):
-            parsed_blocks[date_key] = {
-                "dow": dow,
-                "source": source_label,
-                "rank_map": {},
-            }
-        elif parsed_blocks[date_key]["source"] != source_label:
-            continue
-
-        for tr in tbl.find_all("tr"):
-            cells = [td.get_text(" ", strip=True) for td in tr.find_all(["td", "th"])]
-            if len(cells) < 7:
+        if current_date:
+            if ("ランキング：" in line or "前日集計：" in line) and "デイリー上映25分前販売数合計ランキング" not in line:
+                current_date = None
                 continue
 
-            rank = clean_int(cells[0])
-            if rank < 1 or rank > 25:
-                continue
-
-            title = normalize_title(cells[6])
-            if not title or title == "映画（作品名）":
-                continue
-
-            parsed_blocks[date_key]["rank_map"][rank] = {
-                "rank": rank,
-                "sales": clean_int(cells[1]),
-                "seats": clean_int(cells[2]),
-                "shows": clean_int(cells[3]),
-                "theaters": clean_int(cells[4]),
-                "wow": parse_wow(cells[5]),
-                "title": title,
-            }
+            m_row = row_pattern.match(line)
+            if m_row:
+                rank = int(m_row.group(1))
+                if 1 <= rank <= 25:
+                    parsed_blocks[current_date]["rank_map"][rank] = {
+                        "rank": rank,
+                        "sales": clean_int(m_row.group(2)),
+                        "seats": clean_int(m_row.group(3)),
+                        "shows": clean_int(m_row.group(4)),
+                        "theaters": clean_int(m_row.group(5)),
+                        "wow": parse_wow(m_row.group(6)),
+                        "title": normalize_title(m_row.group(7)),
+                    }
 
     updated_dates = []
     for date_key, blk in parsed_blocks.items():
