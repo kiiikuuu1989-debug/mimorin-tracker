@@ -1153,5 +1153,236 @@
         "title": "映画「タコピーの原罪 -ありがとう、また明日-」"
       }
     ]
+  },
+  "2026-12-14": {
+    "dow": "月",
+    "source": "確定",
+    "items": [
+      {
+        "rank": 1,
+        "sales": 161670,
+        "seats": 624477,
+        "shows": 2563,
+        "theaters": 228,
+        "wow": 43.4,
+        "title": "VIVANT"
+      },
+      {
+        "rank": 2,
+        "sales": 71393,
+        "seats": 467858,
+        "shows": 2200,
+        "theaters": 239,
+        "wow": null,
+        "title": "劇場版 薬屋のひとりごと 亡妃の秘宝"
+      },
+      {
+        "rank": 3,
+        "sales": 11840,
+        "seats": 90010,
+        "shows": 737,
+        "theaters": 228,
+        "wow": 70.5,
+        "title": "ゴジラ-0.0"
+      },
+      {
+        "rank": 4,
+        "sales": 6675,
+        "seats": 101247,
+        "shows": 822,
+        "theaters": 228,
+        "wow": 50.1,
+        "title": "ビリーと魔法のはじまり"
+      },
+      {
+        "rank": 5,
+        "sales": 5270,
+        "seats": 36960,
+        "shows": 268,
+        "theaters": 207,
+        "wow": 109.3,
+        "title": "映画ちいかわ 人魚の島のひみつ"
+      },
+      {
+        "rank": 6,
+        "sales": 3685,
+        "seats": 51666,
+        "shows": 462,
+        "theaters": 220,
+        "wow": 84.5,
+        "title": "魔法使いの夜"
+      },
+      {
+        "rank": 7,
+        "sales": 2300,
+        "seats": 52747,
+        "shows": 456,
+        "theaters": 199,
+        "wow": 47.6,
+        "title": "お姉ちゃんの翠くん"
+      },
+      {
+        "rank": 8,
+        "sales": 2286,
+        "seats": 25243,
+        "shows": 221,
+        "theaters": 204,
+        "wow": 75.8,
+        "title": "ママがもうこの世界にいなくても 私の命の日記"
+      },
+      {
+        "rank": 9,
+        "sales": 2208,
+        "seats": 50445,
+        "shows": 362,
+        "theaters": 129,
+        "wow": null,
+        "title": "薔薇の鎖"
+      },
+      {
+        "rank": 10,
+        "sales": 2062,
+        "seats": 11122,
+        "shows": 88,
+        "theaters": 46,
+        "wow": null,
+        "title": "羊の皮を着たケモノ"
+      },
+      {
+        "rank": 11,
+        "sales": 1934,
+        "seats": 19190,
+        "shows": 164,
+        "theaters": 166,
+        "wow": 81.2,
+        "title": "汝、星のごとく"
+      },
+      {
+        "rank": 12,
+        "sales": 1872,
+        "seats": 25588,
+        "shows": 220,
+        "theaters": 193,
+        "wow": 53.8,
+        "title": "君の話"
+      },
+      {
+        "rank": 13,
+        "sales": 1396,
+        "seats": 19721,
+        "shows": 141,
+        "theaters": 144,
+        "wow": 72.3,
+        "title": "装甲騎兵ボトムズ 灰色の魔女(ヘクセ) 第1作"
+      },
+      {
+        "rank": 14,
+        "sales": 1302,
+        "seats": 13762,
+        "shows": 119,
+        "theaters": 53,
+        "wow": null,
+        "title": "NORMAL/ノーマル"
+      },
+      {
+        "rank": 15,
+        "sales": 1175,
+        "seats": 14789,
+        "shows": 128,
+        "theaters": 47,
+        "wow": null,
+        "title": "風林火山"
+      },
+      {
+        "rank": 16,
+        "sales": 1170,
+        "seats": 19956,
+        "shows": 169,
+        "theaters": 169,
+        "wow": 70.8,
+        "title": "ワンダンス"
+      },
+      {
+        "rank": 17,
+        "sales": 1040,
+        "seats": 9669,
+        "shows": 76,
+        "theaters": 79,
+        "wow": 61.2,
+        "title": "青春ブタ野郎はディアフレンドの夢を見ない"
+      },
+      {
+        "rank": 18,
+        "sales": 992,
+        "seats": 23625,
+        "shows": 152,
+        "theaters": 59,
+        "wow": null,
+        "title": "超宇宙刑事ギャバン インフィニティ VS ライヤ"
+      },
+      {
+        "rank": 19,
+        "sales": 921,
+        "seats": 13118,
+        "shows": 111,
+        "theaters": 115,
+        "wow": 56.0,
+        "title": "クリスマス・キャロル/3人のゴーストたち"
+      },
+      {
+        "rank": 20,
+        "sales": 862,
+        "seats": 13509,
+        "shows": 108,
+        "theaters": 110,
+        "wow": 157.6,
+        "title": "楽園追放 心のレゾナンス"
+      },
+      {
+        "rank": 21,
+        "sales": 593,
+        "seats": 3958,
+        "shows": 37,
+        "theaters": 22,
+        "wow": null,
+        "title": "もっともあぶない刑事"
+      },
+      {
+        "rank": 22,
+        "sales": 559,
+        "seats": 10409,
+        "shows": 81,
+        "theaters": 84,
+        "wow": 65.5,
+        "title": "呪いのスマホ"
+      },
+      {
+        "rank": 23,
+        "sales": 509,
+        "seats": 3858,
+        "shows": 32,
+        "theaters": 32,
+        "wow": 82.9,
+        "title": "我々は宇宙人"
+      },
+      {
+        "rank": 24,
+        "sales": 425,
+        "seats": 9912,
+        "shows": 81,
+        "theaters": 63,
+        "wow": null,
+        "title": "機動戦士ガンダム 閃光のハサウェイ キルケーの魔女"
+      },
+      {
+        "rank": 25,
+        "sales": 407,
+        "seats": 9523,
+        "shows": 83,
+        "theaters": 85,
+        "wow": 47.7,
+        "title": "このごにおよんで愛など ゲストトーク付き上映会"
+      }
+    ]
   }
 }
