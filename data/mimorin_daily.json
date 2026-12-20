@@ -2539,5 +2539,236 @@
         "title": "ラブル&クルー IN シアター"
       }
     ]
+  },
+  "2026-12-20": {
+    "dow": "日",
+    "source": "確定",
+    "items": [
+      {
+        "rank": 1,
+        "sales": 232209,
+        "seats": 500760,
+        "shows": 2336,
+        "theaters": 230,
+        "wow": 59.8,
+        "title": "VIVANT"
+      },
+      {
+        "rank": 2,
+        "sales": 166659,
+        "seats": 437857,
+        "shows": 1810,
+        "theaters": 228,
+        "wow": null,
+        "title": "アベンジャーズ/ドゥームズデイ"
+      },
+      {
+        "rank": 3,
+        "sales": 88236,
+        "seats": 249011,
+        "shows": 1566,
+        "theaters": 230,
+        "wow": 57.6,
+        "title": "劇場版 薬屋のひとりごと 亡妃の秘宝"
+      },
+      {
+        "rank": 4,
+        "sales": 28004,
+        "seats": 64253,
+        "shows": 426,
+        "theaters": 215,
+        "wow": 123.6,
+        "title": "映画ちいかわ 人魚の島のひみつ"
+      },
+      {
+        "rank": 5,
+        "sales": 23517,
+        "seats": 62905,
+        "shows": 528,
+        "theaters": 229,
+        "wow": 67.6,
+        "title": "ビリーと魔法のはじまり"
+      },
+      {
+        "rank": 6,
+        "sales": 22503,
+        "seats": 59693,
+        "shows": 516,
+        "theaters": 227,
+        "wow": 70.9,
+        "title": "ゴジラ-0.0"
+      },
+      {
+        "rank": 7,
+        "sales": 19850,
+        "seats": 183771,
+        "shows": 1218,
+        "theaters": 227,
+        "wow": null,
+        "title": "デューン 砂の惑星 PART3"
+      },
+      {
+        "rank": 8,
+        "sales": 12996,
+        "seats": 98997,
+        "shows": 823,
+        "theaters": 224,
+        "wow": null,
+        "title": "人生を変えたコント"
+      },
+      {
+        "rank": 9,
+        "sales": 3077,
+        "seats": 25870,
+        "shows": 226,
+        "theaters": 211,
+        "wow": 37.3,
+        "title": "魔法使いの夜"
+      },
+      {
+        "rank": 10,
+        "sales": 2987,
+        "seats": 8680,
+        "shows": 77,
+        "theaters": 25,
+        "wow": null,
+        "title": "阪神タイガース THE OFFICIAL MOVIE 2026 -熱覇の記憶-"
+      },
+      {
+        "rank": 11,
+        "sales": 2927,
+        "seats": 11746,
+        "shows": 100,
+        "theaters": 100,
+        "wow": 39.4,
+        "title": "ママがもうこの世界にいなくても 私の命の日記"
+      },
+      {
+        "rank": 12,
+        "sales": 2731,
+        "seats": 23190,
+        "shows": 195,
+        "theaters": 181,
+        "wow": 44.6,
+        "title": "お姉ちゃんの翠くん"
+      },
+      {
+        "rank": 13,
+        "sales": 2614,
+        "seats": 5827,
+        "shows": 47,
+        "theaters": 26,
+        "wow": null,
+        "title": "HAWKS THE MOVIE 2026"
+      },
+      {
+        "rank": 14,
+        "sales": 2120,
+        "seats": 4221,
+        "shows": 32,
+        "theaters": 31,
+        "wow": null,
+        "title": "すとろべりーめもりー Vol.10th anniversary ~すとぷり ARENA"
+      },
+      {
+        "rank": 15,
+        "sales": 1941,
+        "seats": 14695,
+        "shows": 101,
+        "theaters": 98,
+        "wow": 63.9,
+        "title": "ラブル&クルー IN シアター"
+      },
+      {
+        "rank": 16,
+        "sales": 1648,
+        "seats": 4424,
+        "shows": 41,
+        "theaters": 36,
+        "wow": null,
+        "title": "さよなら銀河鉄道999 アンドロメダ終着駅"
+      },
+      {
+        "rank": 17,
+        "sales": 1578,
+        "seats": 2528,
+        "shows": 6,
+        "theaters": 2,
+        "wow": null,
+        "title": "空白"
+      },
+      {
+        "rank": 18,
+        "sales": 1320,
+        "seats": 6224,
+        "shows": 46,
+        "theaters": 42,
+        "wow": 43.0,
+        "title": "羊の皮を着たケモノ"
+      },
+      {
+        "rank": 19,
+        "sales": 1280,
+        "seats": 11762,
+        "shows": 81,
+        "theaters": 50,
+        "wow": 34.6,
+        "title": "超宇宙刑事ギャバン インフィニティ VS ライヤ"
+      },
+      {
+        "rank": 20,
+        "sales": 1198,
+        "seats": 10044,
+        "shows": 83,
+        "theaters": 86,
+        "wow": 29.7,
+        "title": "君の話"
+      },
+      {
+        "rank": 21,
+        "sales": 885,
+        "seats": 18278,
+        "shows": 128,
+        "theaters": 123,
+        "wow": 25.8,
+        "title": "薔薇の鎖"
+      },
+      {
+        "rank": 22,
+        "sales": 880,
+        "seats": 1021,
+        "shows": 3,
+        "theaters": 2,
+        "wow": null,
+        "title": "ハッピーアワー(2015)"
+      },
+      {
+        "rank": 23,
+        "sales": 730,
+        "seats": 1812,
+        "shows": 13,
+        "theaters": 13,
+        "wow": 22.2,
+        "title": "汝、星のごとく"
+      },
+      {
+        "rank": 24,
+        "sales": 689,
+        "seats": 5763,
+        "shows": 41,
+        "theaters": 42,
+        "wow": 25.6,
+        "title": "装甲騎兵ボトムズ 灰色の魔女(ヘクセ) 第1作"
+      },
+      {
+        "rank": 25,
+        "sales": 504,
+        "seats": 7263,
+        "shows": 56,
+        "theaters": 41,
+        "wow": 25.0,
+        "title": "NORMAL/ノーマル"
+      }
+    ]
   }
 }
