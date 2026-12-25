@@ -3694,5 +3694,236 @@
         "title": "超宇宙刑事ギャバン インフィニティ VS ライヤ"
       }
     ]
+  },
+  "2026-12-25": {
+    "dow": "金",
+    "source": "確定",
+    "items": [
+      {
+        "rank": 1,
+        "sales": 84183,
+        "seats": 408926,
+        "shows": 1529,
+        "theaters": 230,
+        "wow": 76.4,
+        "title": "VIVANT"
+      },
+      {
+        "rank": 2,
+        "sales": 49078,
+        "seats": 298017,
+        "shows": 1301,
+        "theaters": 229,
+        "wow": 20.4,
+        "title": "アベンジャーズ/ドゥームズデイ"
+      },
+      {
+        "rank": 3,
+        "sales": 37495,
+        "seats": 204827,
+        "shows": 1149,
+        "theaters": 230,
+        "wow": null,
+        "title": "SUKIYAKI 上を向いて歩こう"
+      },
+      {
+        "rank": 4,
+        "sales": 34000,
+        "seats": 170211,
+        "shows": 1123,
+        "theaters": 230,
+        "wow": 75.8,
+        "title": "劇場版 薬屋のひとりごと 亡妃の秘宝"
+      },
+      {
+        "rank": 5,
+        "sales": 22567,
+        "seats": 143483,
+        "shows": 1069,
+        "theaters": 233,
+        "wow": null,
+        "title": "ジュマンジ/オープンワールド"
+      },
+      {
+        "rank": 6,
+        "sales": 18899,
+        "seats": 153497,
+        "shows": 1051,
+        "theaters": 224,
+        "wow": null,
+        "title": "BYE BYE LOVE 探偵はBARにいる"
+      },
+      {
+        "rank": 7,
+        "sales": 9457,
+        "seats": 51357,
+        "shows": 377,
+        "theaters": 220,
+        "wow": 125.7,
+        "title": "ゴジラ-0.0"
+      },
+      {
+        "rank": 8,
+        "sales": 8610,
+        "seats": 42393,
+        "shows": 319,
+        "theaters": 214,
+        "wow": 268.7,
+        "title": "ビリーと魔法のはじまり"
+      },
+      {
+        "rank": 9,
+        "sales": 6618,
+        "seats": 100686,
+        "shows": 724,
+        "theaters": 225,
+        "wow": 29.8,
+        "title": "デューン 砂の惑星 PART3"
+      },
+      {
+        "rank": 10,
+        "sales": 4727,
+        "seats": 14420,
+        "shows": 113,
+        "theaters": 55,
+        "wow": null,
+        "title": "巨頭オ"
+      },
+      {
+        "rank": 11,
+        "sales": 4298,
+        "seats": 45442,
+        "shows": 376,
+        "theaters": 203,
+        "wow": 33.4,
+        "title": "人生を変えたコント"
+      },
+      {
+        "rank": 12,
+        "sales": 4174,
+        "seats": 39289,
+        "shows": 259,
+        "theaters": 208,
+        "wow": 172.6,
+        "title": "映画ちいかわ 人魚の島のひみつ"
+      },
+      {
+        "rank": 13,
+        "sales": 3552,
+        "seats": 15822,
+        "shows": 131,
+        "theaters": 137,
+        "wow": 264.7,
+        "title": "ママがもうこの世界にいなくても 私の命の日記"
+      },
+      {
+        "rank": 14,
+        "sales": 2509,
+        "seats": 3479,
+        "shows": 16,
+        "theaters": 8,
+        "wow": null,
+        "title": "映画 文豪ストレイドッグス BEAST"
+      },
+      {
+        "rank": 15,
+        "sales": 1417,
+        "seats": 8097,
+        "shows": 66,
+        "theaters": 62,
+        "wow": null,
+        "title": "中島みゆき 夜会VOL.18「橋の下のアルカディア」-劇場版-"
+      },
+      {
+        "rank": 16,
+        "sales": 1197,
+        "seats": 24479,
+        "shows": 206,
+        "theaters": 208,
+        "wow": 59.6,
+        "title": "魔法使いの夜"
+      },
+      {
+        "rank": 17,
+        "sales": 1195,
+        "seats": 19524,
+        "shows": 148,
+        "theaters": 155,
+        "wow": 95.1,
+        "title": "お姉ちゃんの翠くん"
+      },
+      {
+        "rank": 18,
+        "sales": 1173,
+        "seats": 1173,
+        "shows": 8,
+        "theaters": 5,
+        "wow": null,
+        "title": "文豪ストレイドッグス DEAD APPLE"
+      },
+      {
+        "rank": 19,
+        "sales": 837,
+        "seats": 6144,
+        "shows": 50,
+        "theaters": 54,
+        "wow": 290.6,
+        "title": "楽園追放 心のレゾナンス"
+      },
+      {
+        "rank": 20,
+        "sales": 790,
+        "seats": 4332,
+        "shows": 35,
+        "theaters": 26,
+        "wow": 28.0,
+        "title": "HAWKS THE MOVIE 2026"
+      },
+      {
+        "rank": 21,
+        "sales": 691,
+        "seats": 13852,
+        "shows": 107,
+        "theaters": 50,
+        "wow": null,
+        "title": "キャット・イン・ザ・ハット"
+      },
+      {
+        "rank": 22,
+        "sales": 675,
+        "seats": 4704,
+        "shows": 38,
+        "theaters": 24,
+        "wow": 28.9,
+        "title": "阪神タイガース THE OFFICIAL MOVIE 2026 -熱覇の記憶-"
+      },
+      {
+        "rank": 23,
+        "sales": 565,
+        "seats": 4636,
+        "shows": 40,
+        "theaters": 42,
+        "wow": 66.2,
+        "title": "君の話"
+      },
+      {
+        "rank": 24,
+        "sales": 526,
+        "seats": 2438,
+        "shows": 19,
+        "theaters": 10,
+        "wow": null,
+        "title": "MARINES DOCUMENTARY 2025 すべての敗れざる者たちへ"
+      },
+      {
+        "rank": 25,
+        "sales": 440,
+        "seats": 744,
+        "shows": 7,
+        "theaters": 2,
+        "wow": null,
+        "title": "きみに贈る最強のうた"
+      }
+    ]
   }
 }
