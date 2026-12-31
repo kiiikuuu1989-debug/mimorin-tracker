@@ -5080,5 +5080,236 @@
         "title": "オペラ座の怪人"
       }
     ]
+  },
+  "2026-12-31": {
+    "dow": "木",
+    "source": "確定",
+    "items": [
+      {
+        "rank": 1,
+        "sales": 106086,
+        "seats": 379220,
+        "shows": 1349,
+        "theaters": 230,
+        "wow": 146.7,
+        "title": "VIVANT"
+      },
+      {
+        "rank": 2,
+        "sales": 37185,
+        "seats": 161163,
+        "shows": 1057,
+        "theaters": 230,
+        "wow": 126.0,
+        "title": "劇場版 薬屋のひとりごと 亡妃の秘宝"
+      },
+      {
+        "rank": 3,
+        "sales": 36702,
+        "seats": 272566,
+        "shows": 1190,
+        "theaters": 229,
+        "wow": 92.4,
+        "title": "アベンジャーズ/ドゥームズデイ"
+      },
+      {
+        "rank": 4,
+        "sales": 20663,
+        "seats": 192628,
+        "shows": 1099,
+        "theaters": 230,
+        "wow": null,
+        "title": "SUKIYAKI 上を向いて歩こう"
+      },
+      {
+        "rank": 5,
+        "sales": 14945,
+        "seats": 137981,
+        "shows": 1015,
+        "theaters": 231,
+        "wow": null,
+        "title": "ジュマンジ/オープンワールド"
+      },
+      {
+        "rank": 6,
+        "sales": 13528,
+        "seats": 49720,
+        "shows": 352,
+        "theaters": 216,
+        "wow": 174.4,
+        "title": "ゴジラ-0.0"
+      },
+      {
+        "rank": 7,
+        "sales": 11200,
+        "seats": 39975,
+        "shows": 299,
+        "theaters": 212,
+        "wow": 161.5,
+        "title": "ビリーと魔法のはじまり"
+      },
+      {
+        "rank": 8,
+        "sales": 9215,
+        "seats": 144178,
+        "shows": 1000,
+        "theaters": 224,
+        "wow": 14398.4,
+        "title": "BYE BYE LOVE 探偵はBARにいる"
+      },
+      {
+        "rank": 9,
+        "sales": 6699,
+        "seats": 98914,
+        "shows": 694,
+        "theaters": 222,
+        "wow": 73.1,
+        "title": "デューン 砂の惑星 PART3"
+      },
+      {
+        "rank": 10,
+        "sales": 6676,
+        "seats": 36889,
+        "shows": 241,
+        "theaters": 209,
+        "wow": 202.9,
+        "title": "映画ちいかわ 人魚の島のひみつ"
+      },
+      {
+        "rank": 11,
+        "sales": 3277,
+        "seats": 41944,
+        "shows": 342,
+        "theaters": 199,
+        "wow": 59.9,
+        "title": "人生を変えたコント"
+      },
+      {
+        "rank": 12,
+        "sales": 1692,
+        "seats": 14180,
+        "shows": 100,
+        "theaters": 51,
+        "wow": null,
+        "title": "巨頭オ"
+      },
+      {
+        "rank": 13,
+        "sales": 1623,
+        "seats": 7250,
+        "shows": 64,
+        "theaters": 52,
+        "wow": null,
+        "title": "十周年記念特別公演 舞台「刀剣乱舞」陽伝 月と太陽と星々よ<前編> ライブビューイング"
+      },
+      {
+        "rank": 14,
+        "sales": 1615,
+        "seats": 25579,
+        "shows": 202,
+        "theaters": 202,
+        "wow": 95.8,
+        "title": "魔法使いの夜"
+      },
+      {
+        "rank": 15,
+        "sales": 1582,
+        "seats": 12524,
+        "shows": 98,
+        "theaters": 98,
+        "wow": 57.6,
+        "title": "ママがもうこの世界にいなくても 私の命の日記"
+      },
+      {
+        "rank": 16,
+        "sales": 1284,
+        "seats": 4892,
+        "shows": 38,
+        "theaters": 38,
+        "wow": null,
+        "title": "にじさんじ AR STAGE LIGHT UP TONES ライブビューイング"
+      },
+      {
+        "rank": 17,
+        "sales": 815,
+        "seats": 3671,
+        "shows": 27,
+        "theaters": 23,
+        "wow": 95.0,
+        "title": "HAWKS THE MOVIE 2026"
+      },
+      {
+        "rank": 18,
+        "sales": 810,
+        "seats": 4337,
+        "shows": 34,
+        "theaters": 24,
+        "wow": 90.1,
+        "title": "阪神タイガース THE OFFICIAL MOVIE 2026 -熱覇の記憶-"
+      },
+      {
+        "rank": 19,
+        "sales": 782,
+        "seats": 8076,
+        "shows": 65,
+        "theaters": 62,
+        "wow": null,
+        "title": "中島みゆき 夜会VOL.18「橋の下のアルカディア」-劇場版-"
+      },
+      {
+        "rank": 20,
+        "sales": 770,
+        "seats": 19188,
+        "shows": 142,
+        "theaters": 142,
+        "wow": 73.5,
+        "title": "お姉ちゃんの翠くん"
+      },
+      {
+        "rank": 21,
+        "sales": 674,
+        "seats": 5983,
+        "shows": 42,
+        "theaters": 41,
+        "wow": 101.0,
+        "title": "青春ブタ野郎はディアフレンドの夢を見ない"
+      },
+      {
+        "rank": 22,
+        "sales": 656,
+        "seats": 8360,
+        "shows": 54,
+        "theaters": 49,
+        "wow": 649.5,
+        "title": "ラブル&クルー IN シアター"
+      },
+      {
+        "rank": 23,
+        "sales": 571,
+        "seats": 12338,
+        "shows": 100,
+        "theaters": 50,
+        "wow": null,
+        "title": "キャット・イン・ザ・ハット"
+      },
+      {
+        "rank": 24,
+        "sales": 492,
+        "seats": 2998,
+        "shows": 21,
+        "theaters": 22,
+        "wow": null,
+        "title": "オペラ座の怪人"
+      },
+      {
+        "rank": 25,
+        "sales": 480,
+        "seats": 4234,
+        "shows": 36,
+        "theaters": 36,
+        "wow": 118.2,
+        "title": "さよなら銀河鉄道999 アンドロメダ終着駅"
+      }
+    ]
   }
 }
