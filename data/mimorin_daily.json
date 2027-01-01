@@ -5311,5 +5311,236 @@
         "title": "さよなら銀河鉄道999 アンドロメダ終着駅"
       }
     ]
+  },
+  "2027-01-01": {
+    "dow": "金",
+    "source": "確定",
+    "items": [
+      {
+        "rank": 1,
+        "sales": 122256,
+        "seats": 419997,
+        "shows": 1505,
+        "theaters": 230,
+        "wow": 145.2,
+        "title": "VIVANT"
+      },
+      {
+        "rank": 2,
+        "sales": 49353,
+        "seats": 121204,
+        "shows": 608,
+        "theaters": 214,
+        "wow": 1182.4,
+        "title": "映画ちいかわ 人魚の島のひみつ"
+      },
+      {
+        "rank": 3,
+        "sales": 44698,
+        "seats": 185119,
+        "shows": 1032,
+        "theaters": 230,
+        "wow": 131.5,
+        "title": "劇場版 薬屋のひとりごと 亡妃の秘宝"
+      },
+      {
+        "rank": 4,
+        "sales": 36840,
+        "seats": 221831,
+        "shows": 1080,
+        "theaters": 225,
+        "wow": 75.1,
+        "title": "アベンジャーズ/ドゥームズデイ"
+      },
+      {
+        "rank": 5,
+        "sales": 33319,
+        "seats": 143991,
+        "shows": 1007,
+        "theaters": 230,
+        "wow": 88.9,
+        "title": "SUKIYAKI 上を向いて歩こう"
+      },
+      {
+        "rank": 6,
+        "sales": 20452,
+        "seats": 130719,
+        "shows": 962,
+        "theaters": 234,
+        "wow": null,
+        "title": "コロニー/群体"
+      },
+      {
+        "rank": 7,
+        "sales": 17746,
+        "seats": 55150,
+        "shows": 366,
+        "theaters": 217,
+        "wow": 187.6,
+        "title": "ゴジラ-0.0"
+      },
+      {
+        "rank": 8,
+        "sales": 15016,
+        "seats": 39584,
+        "shows": 244,
+        "theaters": 198,
+        "wow": null,
+        "title": "スパイダーマン:(ブランド・ニュー)ブランド・ニュー・デイ"
+      },
+      {
+        "rank": 9,
+        "sales": 14132,
+        "seats": 84722,
+        "shows": 693,
+        "theaters": 215,
+        "wow": 62.6,
+        "title": "ジュマンジ/オープンワールド"
+      },
+      {
+        "rank": 10,
+        "sales": 10301,
+        "seats": 87985,
+        "shows": 707,
+        "theaters": 224,
+        "wow": 54.5,
+        "title": "BYE BYE LOVE 探偵はBARにいる"
+      },
+      {
+        "rank": 11,
+        "sales": 10014,
+        "seats": 42727,
+        "shows": 323,
+        "theaters": 210,
+        "wow": 116.3,
+        "title": "ビリーと魔法のはじまり"
+      },
+      {
+        "rank": 12,
+        "sales": 5343,
+        "seats": 50371,
+        "shows": 354,
+        "theaters": 220,
+        "wow": 80.7,
+        "title": "デューン 砂の惑星 PART3"
+      },
+      {
+        "rank": 13,
+        "sales": 4218,
+        "seats": 42589,
+        "shows": 314,
+        "theaters": 108,
+        "wow": null,
+        "title": "グリーンランド -地球最後の希望-"
+      },
+      {
+        "rank": 14,
+        "sales": 2551,
+        "seats": 26881,
+        "shows": 200,
+        "theaters": 193,
+        "wow": 59.4,
+        "title": "人生を変えたコント"
+      },
+      {
+        "rank": 15,
+        "sales": 1876,
+        "seats": 8387,
+        "shows": 31,
+        "theaters": 10,
+        "wow": null,
+        "title": "超かぐや姫!"
+      },
+      {
+        "rank": 16,
+        "sales": 1460,
+        "seats": 15015,
+        "shows": 115,
+        "theaters": 111,
+        "wow": 41.1,
+        "title": "ママがもうこの世界にいなくても 私の命の日記"
+      },
+      {
+        "rank": 17,
+        "sales": 1199,
+        "seats": 17433,
+        "shows": 126,
+        "theaters": 128,
+        "wow": 100.2,
+        "title": "魔法使いの夜"
+      },
+      {
+        "rank": 18,
+        "sales": 1137,
+        "seats": 3844,
+        "shows": 29,
+        "theaters": 17,
+        "wow": null,
+        "title": "あぶない刑事(1987)"
+      },
+      {
+        "rank": 19,
+        "sales": 1071,
+        "seats": 15691,
+        "shows": 134,
+        "theaters": 69,
+        "wow": null,
+        "title": "陽だまりの歌が聴こえる"
+      },
+      {
+        "rank": 20,
+        "sales": 868,
+        "seats": 12175,
+        "shows": 94,
+        "theaters": 55,
+        "wow": 782.0,
+        "title": "蜘蛛女のキス"
+      },
+      {
+        "rank": 21,
+        "sales": 834,
+        "seats": 12045,
+        "shows": 86,
+        "theaters": 78,
+        "wow": null,
+        "title": "中島みゆきコンサート「歌会VOL.1」劇場版"
+      },
+      {
+        "rank": 22,
+        "sales": 807,
+        "seats": 12887,
+        "shows": 43,
+        "theaters": 43,
+        "wow": null,
+        "title": "ジョン・レノン&オノ・ヨーコ:One to One"
+      },
+      {
+        "rank": 23,
+        "sales": 742,
+        "seats": 1482,
+        "shows": 6,
+        "theaters": 4,
+        "wow": null,
+        "title": "SCREENX / SAION体験会"
+      },
+      {
+        "rank": 24,
+        "sales": 614,
+        "seats": 7823,
+        "shows": 54,
+        "theaters": 43,
+        "wow": 13.0,
+        "title": "巨頭オ"
+      },
+      {
+        "rank": 25,
+        "sales": 543,
+        "seats": 3455,
+        "shows": 26,
+        "theaters": 22,
+        "wow": 68.7,
+        "title": "HAWKS THE MOVIE 2026"
+      }
+    ]
   }
 }
